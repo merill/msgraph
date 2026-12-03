@@ -1,7 +1,7 @@
 {
   "version": "beta",
-  "generated": "2026-12-02T00:34:45Z",
-  "count": 30278,
+  "generated": "2026-12-03T05:46:17Z",
+  "count": 30375,
   "endpoints": [
     {
       "path": "/accessReviewDecisions",
@@ -770,6 +770,13 @@
       "resource": "admin"
     },
     {
+      "path": "/admin/configurationManagement/configurationMonitors/{configurationMonitor-id}/template",
+      "method": "GET",
+      "summary": "Get template from admin",
+      "description": "The template version referenced by the monitor. Supply templateId and version inline when creating a template-linked monitor. Supports $expand; cross-tenant expansion requires $select=version,templateId. Direct writes to the /template navigation endpoint aren't supported.",
+      "resource": "admin"
+    },
+    {
       "path": "/admin/configurationManagement/configurationSnapshotJobs",
       "method": "GET",
       "summary": "List configurationSnapshotJobs",
@@ -802,6 +809,152 @@
       "method": "GET",
       "summary": "Get configurationSnapshots from admin",
       "description": "A container for configuration snapshot baselines.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates",
+      "method": "GET",
+      "summary": "List configurationTemplates",
+      "description": "Get a list of the configurationTemplate objects and their properties.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates",
+      "method": "POST",
+      "summary": "Create configurationTemplate",
+      "description": "Create a configurationTemplate with an initial version and baseline.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}",
+      "method": "DELETE",
+      "summary": "Delete configurationTemplate",
+      "description": "Delete a configurationTemplate.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}",
+      "method": "GET",
+      "summary": "Get configurationTemplate",
+      "description": "Get the properties and relationships of a configurationTemplate.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}",
+      "method": "PATCH",
+      "summary": "Update configurationTemplate",
+      "description": "Update the display name of a configurationTemplate.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions",
+      "method": "GET",
+      "summary": "List versions",
+      "description": "Get the versions of a configurationTemplate.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions",
+      "method": "POST",
+      "summary": "Create configurationTemplateVersion",
+      "description": "Create a new configurationTemplateVersion with a desired-state baseline. A template can contain at most three versions. Creating a version doesn't change the version referenced by existing monitors.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}",
+      "method": "DELETE",
+      "summary": "Delete navigation property versions for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}",
+      "method": "GET",
+      "summary": "Get versions from admin",
+      "description": "The versions of the template. Each version contains a baseline. Supports $expand, including nested expansion of baseline.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/baseline",
+      "method": "DELETE",
+      "summary": "Delete navigation property baseline for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/baseline",
+      "method": "GET",
+      "summary": "Get baseline from admin",
+      "description": "The desired-state baseline for this version. Set when the version is created and read-only afterward. Supports $expand.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/baseline",
+      "method": "PATCH",
+      "summary": "Update the navigation property baseline in admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedExternalMonitors/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedExternalMonitors/{externalTenantMonitors-tenantId}",
+      "method": "GET",
+      "summary": "Get referencedExternalMonitors from admin",
+      "description": "Read-only references to monitors in other tenants, grouped by tenant. Supports $expand. To include monitor identifiers, use $expand=referencedExternalMonitors($expand=monitors($select=id)). Only the monitor id is available in this nested expansion.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedExternalMonitors/{externalTenantMonitors-tenantId}/monitors",
+      "method": "GET",
+      "summary": "Get monitors from admin",
+      "description": "The monitors in the external tenant that reference the template version. Read-only. When expanded through referencedExternalMonitors, only $select=id is supported.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedExternalMonitors/{externalTenantMonitors-tenantId}/monitors/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedExternalMonitors/{externalTenantMonitors-tenantId}/monitors/{configurationMonitor-id}",
+      "method": "GET",
+      "summary": "Get monitors from admin",
+      "description": "The monitors in the external tenant that reference the template version. Read-only. When expanded through referencedExternalMonitors, only $select=id is supported.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedInternalMonitors",
+      "method": "GET",
+      "summary": "Get referencedInternalMonitors from admin",
+      "description": "The monitors in the template's tenant that reference this version. Read-only; end users can't add or remove references directly. Supports $expand.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedInternalMonitors/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/configurationTemplates/{configurationTemplate-id}/versions/{configurationTemplateVersion-version}/referencedInternalMonitors/{configurationMonitor-id}",
+      "method": "GET",
+      "summary": "Get referencedInternalMonitors from admin",
+      "description": "The monitors in the template's tenant that reference this version. Read-only; end users can't add or remove references directly. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -1837,6 +1990,7 @@
       "path": "/admin/resourcePolicy",
       "method": "GET",
       "summary": "Get resourcePolicy from admin",
+      "description": "The resource policy definitions, assignments, configuration, and evaluation functionality.",
       "resource": "admin"
     },
     {
@@ -1848,13 +2002,15 @@
     {
       "path": "/admin/resourcePolicy/assignments",
       "method": "GET",
-      "summary": "Get assignments from admin",
+      "summary": "List resourcePolicyAssignment objects",
+      "description": "Get the resourcePolicyAssignment objects in the tenant.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/assignments",
       "method": "POST",
-      "summary": "Create new navigation property to assignments for admin",
+      "summary": "Create resourcePolicyAssignment",
+      "description": "Create a new resourcePolicyAssignment object.",
       "resource": "admin"
     },
     {
@@ -1873,6 +2029,7 @@
       "path": "/admin/resourcePolicy/assignments/{resourcePolicyAssignment-uniqueName}",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The policy assignments in the tenant.",
       "resource": "admin"
     },
     {
@@ -1890,7 +2047,8 @@
     {
       "path": "/admin/resourcePolicy/builtInDefinitions",
       "method": "GET",
-      "summary": "Get builtInDefinitions from admin",
+      "summary": "List built-in resourcePolicyDefinition objects",
+      "description": "Get the read-only, Microsoft-authored built-in resourcePolicyDefinition objects available to the tenant.",
       "resource": "admin"
     },
     {
@@ -1903,12 +2061,14 @@
       "path": "/admin/resourcePolicy/builtInDefinitions/{resourcePolicyDefinition-uniqueName}",
       "method": "GET",
       "summary": "Get builtInDefinitions from admin",
+      "description": "The read-only Microsoft-authored policy definitions available to the tenant. Built-in definitions and their previous versions can't be created, updated, or deleted by callers.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/builtInDefinitions/{resourcePolicyDefinition-uniqueName}/assignments",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The assignments for this definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -1921,12 +2081,14 @@
       "path": "/admin/resourcePolicy/builtInDefinitions/{resourcePolicyDefinition-uniqueName}/assignments/{resourcePolicyAssignment-uniqueName}",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The assignments for this definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/builtInDefinitions/{resourcePolicyDefinition-uniqueName}/previousVersions",
       "method": "GET",
       "summary": "Get previousVersions from admin",
+      "description": "The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -1951,6 +2113,7 @@
       "path": "/admin/resourcePolicy/builtInDefinitions/{resourcePolicyDefinition-uniqueName}/previousVersions/{resourcePolicyDefinitionVersion-version}",
       "method": "GET",
       "summary": "Get previousVersions from admin",
+      "description": "The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -1974,31 +2137,36 @@
     {
       "path": "/admin/resourcePolicy/configuration",
       "method": "GET",
-      "summary": "Get configuration from admin",
+      "summary": "Get resourcePolicyConfiguration",
+      "description": "Read the tenant-wide resourcePolicyConfiguration singleton.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/configuration",
       "method": "PATCH",
-      "summary": "Update the navigation property configuration in admin",
+      "summary": "Update resourcePolicyConfiguration",
+      "description": "Update the tenant-wide resourcePolicyConfiguration singleton. Retrieve the current configuration and supply its @odata.etag value in the If-Match header to protect against concurrent changes. A stale ETag causes 412 Precondition Failed; retrieve the latest configuration before retrying the update...",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/configuration/getFederatedIdentityCredentialSubject(appId='{appId}')",
       "method": "GET",
       "summary": "Invoke function getFederatedIdentityCredentialSubject",
+      "description": "Compute the federated identity credential subject for a candidate application. This function is side-effect-free. It doesn't set the configured application ID, activate privileged reads, or persist or enumerate applications. Configure the application's federated identity credential with the retur...",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/definitions",
       "method": "GET",
-      "summary": "Get definitions from admin",
+      "summary": "List resourcePolicyDefinition objects",
+      "description": "Get the customer-authored resourcePolicyDefinition objects in the tenant.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/definitions",
       "method": "POST",
-      "summary": "Create new navigation property to definitions for admin",
+      "summary": "Create resourcePolicyDefinition",
+      "description": "Create a new resourcePolicyDefinition object. Supply a customer-authored Rego policy as JSON or plain text. For JSON requests, supply uniqueName and the JSON-escaped Rego text in rule.policy. For plain-text create requests, supply the Rego policy as the entire body; the service derives uniqueName...",
       "resource": "admin"
     },
     {
@@ -2017,6 +2185,7 @@
       "path": "/admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}",
       "method": "GET",
       "summary": "Get definitions from admin",
+      "description": "The customer-authored policy definitions.",
       "resource": "admin"
     },
     {
@@ -2029,6 +2198,7 @@
       "path": "/admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}/assignments",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The assignments for this definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -2041,12 +2211,14 @@
       "path": "/admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}/assignments/{resourcePolicyAssignment-uniqueName}",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The assignments for this definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}/previousVersions",
       "method": "GET",
       "summary": "Get previousVersions from admin",
+      "description": "The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -2071,6 +2243,7 @@
       "path": "/admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}/previousVersions/{resourcePolicyDefinitionVersion-version}",
       "method": "GET",
       "summary": "Get previousVersions from admin",
+      "description": "The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -2095,6 +2268,7 @@
       "path": "/admin/resourcePolicy/deletedItems",
       "method": "GET",
       "summary": "Get deletedItems from admin",
+      "description": "The container for deleted definitions and assignments.",
       "resource": "admin"
     },
     {
@@ -2106,7 +2280,8 @@
     {
       "path": "/admin/resourcePolicy/deletedItems/assignments",
       "method": "GET",
-      "summary": "Get assignments from admin",
+      "summary": "List deleted resourcePolicyAssignment objects",
+      "description": "Get the deleted resourcePolicyAssignment objects retained in the tenant.",
       "resource": "admin"
     },
     {
@@ -2131,6 +2306,7 @@
       "path": "/admin/resourcePolicy/deletedItems/assignments/{resourcePolicyAssignment-uniqueName}",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The deleted assignments retained for 30 days, during which they can be restored.",
       "resource": "admin"
     },
     {
@@ -2148,7 +2324,8 @@
     {
       "path": "/admin/resourcePolicy/deletedItems/definitions",
       "method": "GET",
-      "summary": "Get definitions from admin",
+      "summary": "List deleted resourcePolicyDefinition objects",
+      "description": "Get the deleted resourcePolicyDefinition objects retained in the tenant.",
       "resource": "admin"
     },
     {
@@ -2173,6 +2350,7 @@
       "path": "/admin/resourcePolicy/deletedItems/definitions/{resourcePolicyDefinition-uniqueName}",
       "method": "GET",
       "summary": "Get definitions from admin",
+      "description": "The deleted definitions retained for 30 days, during which they can be restored.",
       "resource": "admin"
     },
     {
@@ -2185,6 +2363,7 @@
       "path": "/admin/resourcePolicy/deletedItems/definitions/{resourcePolicyDefinition-uniqueName}/assignments",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The assignments for this definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -2197,12 +2376,14 @@
       "path": "/admin/resourcePolicy/deletedItems/definitions/{resourcePolicyDefinition-uniqueName}/assignments/{resourcePolicyAssignment-uniqueName}",
       "method": "GET",
       "summary": "Get assignments from admin",
+      "description": "The assignments for this definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/deletedItems/definitions/{resourcePolicyDefinition-uniqueName}/previousVersions",
       "method": "GET",
       "summary": "Get previousVersions from admin",
+      "description": "The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -2227,6 +2408,7 @@
       "path": "/admin/resourcePolicy/deletedItems/definitions/{resourcePolicyDefinition-uniqueName}/previousVersions/{resourcePolicyDefinitionVersion-version}",
       "method": "GET",
       "summary": "Get previousVersions from admin",
+      "description": "The previous versions of an active customer-authored or built-in definition. Read-only. Supports $expand.",
       "resource": "admin"
     },
     {
@@ -2245,12 +2427,14 @@
       "path": "/admin/resourcePolicy/evaluateAssignedPolicies",
       "method": "POST",
       "summary": "Invoke action evaluateAssignedPolicies",
+      "description": "Evaluate the applicable assigned policies for a supplied API request using resourcePolicyRoot. This action doesn't perform the simulated API request. The reported effect and whether the request would be blocked are returned separately. Policy loading or evaluation errors can appear in the errorDe...",
       "resource": "admin"
     },
     {
       "path": "/admin/resourcePolicy/evaluatePolicy",
       "method": "POST",
       "summary": "Invoke action evaluatePolicy",
+      "description": "Evaluate an inline Rego policy for a supplied API request using resourcePolicyRoot. This action doesn't perform the simulated API request. The reported effect and whether the request would be blocked are returned separately. Policy loading or evaluation errors can appear in the errorDetails prope...",
       "resource": "admin"
     },
     {
@@ -8512,7 +8696,8 @@
     {
       "path": "/auditLogs/resourcePolicy",
       "method": "GET",
-      "summary": "Get resourcePolicy from auditLogs",
+      "summary": "List resourcePolicy",
+      "description": "Get a list of resourcePolicyEvaluationEvent objects that represent Entra Resource Policy (ERP) evaluation audit events for Microsoft Graph requests. Events are retained for seven days with Microsoft Entra ID Free and 30 days with Microsoft Entra ID P1 or P2.",
       "resource": "auditlogs"
     },
     {
@@ -8524,7 +8709,8 @@
     {
       "path": "/auditLogs/resourcePolicy/{resourcePolicyEvaluationEvent-id}",
       "method": "GET",
-      "summary": "Get resourcePolicy from auditLogs",
+      "summary": "Get resourcePolicyEvaluationEvent",
+      "description": "Get a resourcePolicyEvaluationEvent object that represents an Entra Resource Policy (ERP) evaluation audit event. Events are retained for seven days with Microsoft Entra ID Free and 30 days with Microsoft Entra ID P1 or P2.",
       "resource": "auditlogs"
     },
     {
@@ -37449,6 +37635,20 @@
       "resource": "devicemanagement"
     },
     {
+      "path": "/deviceManagement/virtualEndpoint/managedLicenses/retrieveManagedLicenseOperation(operationRequestId='{operationRequestId}')",
+      "method": "GET",
+      "summary": "Invoke function retrieveManagedLicenseOperation",
+      "description": "Retrieve the status and per-user results of a previously submitted operation on the cloudPcManagedLicense collection. Use the service-generated operationRequestId returned by the submitManagedLicenseOperation request. This function is bound to the managed-license collection and doesn't require an...",
+      "resource": "devicemanagement"
+    },
+    {
+      "path": "/deviceManagement/virtualEndpoint/managedLicenses/submitManagedLicenseOperation",
+      "method": "POST",
+      "summary": "Invoke action submitManagedLicenseOperation",
+      "description": "Submit an asynchronous operation on the cloudPcManagedLicense collection to extend Windows 365 Reserve access for specified users. Currently, this action supports only the cloudPcManagedLicenseExtendAccess derived type that extends Windows 365 Reserve access for specified users. This action is bo...",
+      "resource": "devicemanagement"
+    },
+    {
       "path": "/deviceManagement/virtualEndpoint/managedLicenses/{cloudPcManagedLicense-id}",
       "method": "DELETE",
       "summary": "Delete navigation property managedLicenses for deviceManagement",
@@ -37711,14 +37911,15 @@
     {
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail",
       "method": "GET",
-      "summary": "Get userSettingsPersistenceDetail from deviceManagement",
-      "description": "The assignment targeted user settings persistence for the provisioning policy. It allows user application data and Windows settings to be saved and applied between sessions.",
+      "summary": "Get cloudPCUserSettingsPersistenceDetail",
+      "description": "Get a specific cloudPCUserSettingsPersistenceDetail under the selected policy assignment.",
       "resource": "devicemanagement"
     },
     {
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail",
       "method": "PATCH",
-      "summary": "Update the navigation property userSettingsPersistenceDetail in deviceManagement",
+      "summary": "Update cloudPCUserSettingsPersistenceDetail",
+      "description": "Update the specific cloudPCUserSettingsPersistenceDetail object for the selected policy assignment.",
       "resource": "devicemanagement"
     },
     {
@@ -37731,12 +37932,14 @@
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail/bulkCreateUserProfileSnapshot",
       "method": "POST",
       "summary": "Invoke action bulkCreateUserProfileSnapshot",
+      "description": "Trigger a manual snapshot for selected user settings persistence profiles as a long-running operation. This action is bound to the cloudPCUserSettingsPersistenceDetail entity. The created snapshots have snapshotType set to manual.",
       "resource": "devicemanagement"
     },
     {
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail/bulkExportUserProfileSnapshot",
       "method": "POST",
       "summary": "Invoke action bulkExportUserProfileSnapshot",
+      "description": "Export selected snapshots to a customer-managed Azure storage account as a long-running operation. This action is bound to the cloudPCUserSettingsPersistenceDetail entity. Use Get subscriptions and Get storage accounts to discover available storage accounts before you export the snapshots.",
       "resource": "devicemanagement"
     },
     {
@@ -37749,12 +37952,14 @@
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail/retrieveUserSettingsPersistenceProfiles(configurationId='{configurationId}')",
       "method": "GET",
       "summary": "Invoke function retrieveUserSettingsPersistenceProfiles",
+      "description": "Retrieve the user storage list for Cloud PC user settings persistence under the selected Cloud PC policy assignment.",
       "resource": "devicemanagement"
     },
     {
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail/userProfileSnapshots",
       "method": "GET",
-      "summary": "Get userProfileSnapshots from deviceManagement",
+      "summary": "List userProfileSnapshots",
+      "description": "List all snapshots for a cloudPCUserSettingsPersistenceDetail resource through the userProfileSnapshots navigation property.",
       "resource": "devicemanagement"
     },
     {
@@ -37779,6 +37984,7 @@
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail/userProfileSnapshots/{cloudPcUserProfileSnapshot-id}",
       "method": "GET",
       "summary": "Get userProfileSnapshots from deviceManagement",
+      "description": "The collection of point-in-time snapshots of user settings persistence cloud profiles for this assignment. Snapshots are created either automatically by the background service based on snapshotConfiguration, or manually triggered by an IT admin via the bulkCreateUserProfileSnapshot action.",
       "resource": "devicemanagement"
     },
     {
@@ -37791,6 +37997,7 @@
       "path": "/deviceManagement/virtualEndpoint/provisioningPolicies/{cloudPcProvisioningPolicy-id}/assignments/{cloudPcProvisioningPolicyAssignment-id}/userSettingsPersistenceDetail/userProfileSnapshots/{cloudPcUserProfileSnapshot-id}/restore",
       "method": "POST",
       "summary": "Invoke action restore",
+      "description": "Restore a user settings persistence profile from the bound snapshot as a long-running operation. This action is bound to a single cloudPcUserProfileSnapshot entity, identified by its id in the URL. This API overwrites the current profile data with the snapshot's data. Restore can happen within th...",
       "resource": "devicemanagement"
     },
     {
@@ -41780,6 +41987,12 @@
       "path": "/directory/recovery",
       "method": "PATCH",
       "summary": "Update the navigation property recovery in directory",
+      "resource": "directory"
+    },
+    {
+      "path": "/directory/recovery/configuration",
+      "method": "GET",
+      "summary": "Get configuration from directory",
       "resource": "directory"
     },
     {
@@ -97115,8 +97328,8 @@
     {
       "path": "/identityGovernance/entitlementManagement/assignmentRequests/{accessPackageAssignmentRequest-id}",
       "method": "GET",
-      "summary": "Get assignmentRequests from identityGovernance",
-      "description": "Represents access package assignment requests created by or on behalf of a user.",
+      "summary": "Get accessPackageAssignmentRequest",
+      "description": "In Microsoft Entra entitlement management, retrieve the properties and relationships of an accessPackageAssignmentRequest object.",
       "resource": "identitygovernance"
     },
     {
@@ -121612,6 +121825,85 @@
       "resource": "networkaccess"
     },
     {
+      "path": "/networkAccess/webFilteringPolicies",
+      "method": "GET",
+      "summary": "List webFilteringPolicy objects",
+      "description": "Get a list of webFilteringPolicy objects.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies",
+      "method": "POST",
+      "summary": "Create webFilteringPolicy",
+      "description": "Create a webFilteringPolicy.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}",
+      "method": "DELETE",
+      "summary": "Delete webFilteringPolicy",
+      "description": "Delete a webFilteringPolicy.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}",
+      "method": "GET",
+      "summary": "Get webFilteringPolicy",
+      "description": "Get a webFilteringPolicy.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}",
+      "method": "PATCH",
+      "summary": "Update webFilteringPolicy",
+      "description": "Update a webFilteringPolicy.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}/policyRules",
+      "method": "GET",
+      "summary": "Get policyRules from networkAccess",
+      "description": "Represents the definition of the policy ruleset that makes up the core definition of a policy.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}/policyRules",
+      "method": "POST",
+      "summary": "Create new navigation property to policyRules for networkAccess",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}/policyRules/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}/policyRules/{policyRule-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property policyRules for networkAccess",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}/policyRules/{policyRule-id}",
+      "method": "GET",
+      "summary": "Get policyRules from networkAccess",
+      "description": "Represents the definition of the policy ruleset that makes up the core definition of a policy.",
+      "resource": "networkaccess"
+    },
+    {
+      "path": "/networkAccess/webFilteringPolicies/{webFilteringPolicy-id}/policyRules/{policyRule-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property policyRules in networkAccess",
+      "resource": "networkaccess"
+    },
+    {
       "path": "/oauth2PermissionGrants",
       "method": "GET",
       "summary": "List oauth2PermissionGrants (delegated permission grants)",
@@ -126161,6 +126453,20 @@
       "resource": "policies"
     },
     {
+      "path": "/policies/authenticationFeatureTogglePolicy",
+      "method": "GET",
+      "summary": "Get authenticationFeatureTogglePolicy",
+      "description": "Read the authenticationFeatureTogglePolicy for the authenticated tenant. This method returns one policy object, not a collection. The kerberosChannelBinding setting is returned by default. When no tenant override exists, its value is notConfigured.",
+      "resource": "policies"
+    },
+    {
+      "path": "/policies/authenticationFeatureTogglePolicy",
+      "method": "PATCH",
+      "summary": "Update authenticationFeatureTogglePolicy",
+      "description": "Update the kerberosChannelBinding setting of the authenticationFeatureTogglePolicy for the authenticated tenant. This method updates the existing singleton policy; it doesn't create a policy or support upsert. Settings are scalar properties, not child resources.",
+      "resource": "policies"
+    },
+    {
       "path": "/policies/authenticationFlowsPolicy",
       "method": "DELETE",
       "summary": "Delete navigation property authenticationFlowsPolicy for policies",
@@ -128428,6 +128734,20 @@
       "resource": "print"
     },
     {
+      "path": "/print/printerShares/{printerShare-id}/jobs/release",
+      "method": "POST",
+      "summary": "Invoke action release",
+      "description": "Release a printJob held in the cloud for secure release to print it at the target printer.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/printerShares/{printerShare-id}/jobs/releaseWait()",
+      "method": "GET",
+      "summary": "Invoke function releaseWait",
+      "description": "Get the signed-in user's printJob objects that are held in the cloud for secure release and can be released at the specified physical printer. The results include eligible jobs submitted to pullPrintPrinter resources that the specified physical printer is a member of.",
+      "resource": "print"
+    },
+    {
       "path": "/print/printerShares/{printerShare-id}/jobs/{printJob-id}",
       "method": "DELETE",
       "summary": "Delete navigation property jobs for print",
@@ -128605,7 +128925,14 @@
       "path": "/print/printerShares/{printerShare-id}/printer",
       "method": "GET",
       "summary": "Get printer from print",
-      "description": "The printer that this printer share is related to.",
+      "description": "The printer associated with this printer share.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/printerShares/{printerShare-id}/pullPrintPrinter",
+      "method": "GET",
+      "summary": "Get pullPrintPrinter from print",
+      "description": "The pull print printer that is associated with this printer share.",
       "resource": "print"
     },
     {
@@ -128700,6 +129027,20 @@
       "path": "/print/printers/{printer-id}/jobs/$count",
       "method": "GET",
       "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/printers/{printer-id}/jobs/release",
+      "method": "POST",
+      "summary": "Invoke action release",
+      "description": "Release a printJob held in the cloud for secure release to print it at the target printer.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/printers/{printer-id}/jobs/releaseWait()",
+      "method": "GET",
+      "summary": "Invoke function releaseWait",
+      "description": "Get the signed-in user's printJob objects that are held in the cloud for secure release and can be released at the specified physical printer. The results include eligible jobs submitted to pullPrintPrinter resources that the specified physical printer is a member of.",
       "resource": "print"
     },
     {
@@ -128879,6 +129220,26 @@
       "resource": "print"
     },
     {
+      "path": "/print/printers/{printer-id}/pullPrintPrinters",
+      "method": "GET",
+      "summary": "List pullPrintPrinters for printer",
+      "description": "Get the pullPrintPrinter objects that a printer is a member of.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/printers/{printer-id}/pullPrintPrinters/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/printers/{printer-id}/pullPrintPrinters/{pullPrintPrinter-id}",
+      "method": "GET",
+      "summary": "Get pullPrintPrinters from print",
+      "description": "The pull print printers that this printer is a member of.",
+      "resource": "print"
+    },
+    {
       "path": "/print/printers/{printer-id}/resetDefaults",
       "method": "POST",
       "summary": "Invoke action resetDefaults",
@@ -128962,6 +129323,308 @@
       "method": "GET",
       "summary": "Get definition from print",
       "description": "An abstract definition that is used to create a printTask when triggered by a print event. Read-only.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters",
+      "method": "GET",
+      "summary": "List pullPrintPrinters",
+      "description": "Get a list of the pullPrintPrinter objects and their properties in the tenant.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters",
+      "method": "POST",
+      "summary": "Create pullPrintPrinter",
+      "description": "Create a new pullPrintPrinter object asynchronously.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}",
+      "method": "DELETE",
+      "summary": "Delete pullPrintPrinter",
+      "description": "Delete a pullPrintPrinter.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}",
+      "method": "GET",
+      "summary": "Get pullPrintPrinter",
+      "description": "Read the properties and relationships of a pullPrintPrinter object.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}",
+      "method": "PATCH",
+      "summary": "Update pullPrintPrinter",
+      "description": "Update the properties of a pullPrintPrinter object.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs",
+      "method": "GET",
+      "summary": "Get jobs from print",
+      "description": "The list of jobs that are queued for printing by the printer/printerShare.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs",
+      "method": "POST",
+      "summary": "Create new navigation property to jobs for print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/release",
+      "method": "POST",
+      "summary": "Invoke action release",
+      "description": "Release a printJob held in the cloud for secure release to print it at the target printer.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/releaseWait()",
+      "method": "GET",
+      "summary": "Invoke function releaseWait",
+      "description": "Get the signed-in user's printJob objects that are held in the cloud for secure release and can be released at the specified physical printer. The results include eligible jobs submitted to pullPrintPrinter resources that the specified physical printer is a member of.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property jobs for print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}",
+      "method": "GET",
+      "summary": "Get jobs from print",
+      "description": "The list of jobs that are queued for printing by the printer/printerShare.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property jobs in print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/abort",
+      "method": "POST",
+      "summary": "Invoke action abort",
+      "description": "Abort a print job. Only applications using application permissions can abort a print job. Aborting a print job will only succeed if there is a printTask in a processing state on the associated print job, started by a trigger that the requesting app created. For details about how to register a tas...",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/cancel",
+      "method": "POST",
+      "summary": "Invoke action cancel",
+      "description": "Cancel a print job. Print jobs can be canceled only on behalf of a user, using delegated permissions.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/cancelPrintJob",
+      "method": "POST",
+      "summary": "Invoke action cancelPrintJob",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents",
+      "method": "GET",
+      "summary": "Get documents from print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents",
+      "method": "POST",
+      "summary": "Create new navigation property to documents for print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property documents for print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}",
+      "method": "GET",
+      "summary": "Get documents from print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property documents in print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}/$value",
+      "method": "DELETE",
+      "summary": "Delete media content for the navigation property documents in print",
+      "description": "The unique identifier for an entity. Read-only.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}/$value",
+      "method": "GET",
+      "summary": "Get media content for the navigation property documents from print",
+      "description": "The unique identifier for an entity. Read-only.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}/$value",
+      "method": "PUT",
+      "summary": "Update media content for the navigation property documents in print",
+      "description": "The unique identifier for an entity. Read-only.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/documents/{printDocument-id}/createUploadSession",
+      "method": "POST",
+      "summary": "Invoke action createUploadSession",
+      "description": "Create an upload session that allows an app to iteratively upload ranges of a binary file linked to the print document. As part of the response, this action returns an upload URL that can be used in subsequent sequential PUT queries. Request headers for each PUT operation can be used to specify t...",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/redirect",
+      "method": "POST",
+      "summary": "Invoke action redirect",
+      "description": "Redirect a print job to a different printer. Redirecting a print job will only succeed if there is a printTask in a processing state on the associated print job, started by a trigger that the requesting app created. For details about how to use this API to add pull printing support to Universal P...",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/start",
+      "method": "POST",
+      "summary": "Invoke action start",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/startPrintJob",
+      "method": "POST",
+      "summary": "Invoke action startPrintJob",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks",
+      "method": "GET",
+      "summary": "Get tasks from print",
+      "description": "A list of printTasks that were triggered by this print job.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks",
+      "method": "POST",
+      "summary": "Create new navigation property to tasks for print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks/{printTask-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property tasks for print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks/{printTask-id}",
+      "method": "GET",
+      "summary": "Get tasks from print",
+      "description": "A list of printTasks that were triggered by this print job.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks/{printTask-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property tasks in print",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks/{printTask-id}/definition",
+      "method": "GET",
+      "summary": "Get definition from print",
+      "description": "The printTaskDefinition that was used to create this task. Read-only.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs/{printJob-id}/tasks/{printTask-id}/trigger",
+      "method": "GET",
+      "summary": "Get trigger from print",
+      "description": "The printTaskTrigger that triggered this task's execution. Read-only.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/memberSuggestions()",
+      "method": "GET",
+      "summary": "Invoke function memberSuggestions",
+      "description": "Get a list of printer objects that are eligible candidates to become member printers of a pullPrintPrinter.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/printers",
+      "method": "GET",
+      "summary": "Get printers from print",
+      "description": "The member printers at which print jobs sent to this pull print printer can be released. Use Add printer and Remove printer to manage explicit membership.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/printers/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/printers/{printer-id}",
+      "method": "GET",
+      "summary": "Get printers from print",
+      "description": "The member printers at which print jobs sent to this pull print printer can be released. Use Add printer and Remove printer to manage explicit membership.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/restoreFactoryDefaults",
+      "method": "POST",
+      "summary": "Invoke action restoreFactoryDefaults",
+      "description": "Restore the default settings of a pullPrintPrinter to the values specified by the manufacturer.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/shares",
+      "method": "GET",
+      "summary": "Get shares from print",
+      "description": "The printer shares that are associated with this pull print printer.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/shares/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "print"
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/shares/{printerShare-id}",
+      "method": "GET",
+      "summary": "Get shares from print",
+      "description": "The printer shares that are associated with this pull print printer.",
       "resource": "print"
     },
     {
@@ -129221,6 +129884,20 @@
       "resource": "print"
     },
     {
+      "path": "/print/shares/{printerShare-id}/jobs/release",
+      "method": "POST",
+      "summary": "Invoke action release",
+      "description": "Release a printJob held in the cloud for secure release to print it at the target printer.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/shares/{printerShare-id}/jobs/releaseWait()",
+      "method": "GET",
+      "summary": "Invoke function releaseWait",
+      "description": "Get the signed-in user's printJob objects that are held in the cloud for secure release and can be released at the specified physical printer. The results include eligible jobs submitted to pullPrintPrinter resources that the specified physical printer is a member of.",
+      "resource": "print"
+    },
+    {
       "path": "/print/shares/{printerShare-id}/jobs/{printJob-id}",
       "method": "DELETE",
       "summary": "Delete navigation property jobs for print",
@@ -129398,7 +130075,14 @@
       "path": "/print/shares/{printerShare-id}/printer",
       "method": "GET",
       "summary": "Get printer from print",
-      "description": "The printer that this printer share is related to.",
+      "description": "The printer associated with this printer share.",
+      "resource": "print"
+    },
+    {
+      "path": "/print/shares/{printerShare-id}/pullPrintPrinter",
+      "method": "GET",
+      "summary": "Get pullPrintPrinter for printerShare",
+      "description": "Get the pullPrintPrinter that is associated with a printerShare.",
       "resource": "print"
     },
     {
@@ -139578,26 +140262,6 @@
       "resource": "security"
     },
     {
-      "path": "/security/agenticSecurity/sessions/{investigationSession-id}/agentRuns/{agentRun-id}/messages",
-      "method": "GET",
-      "summary": "Get messages from security",
-      "description": "Read-only investigation messages contained by this run; id maps backend messageId. Supports collection and keyed reads. Message creation is not supported. Collection overflow requires an @odata.nextLink preserving tenant, caller, parent and query context; this schema requirement does not attest r...",
-      "resource": "security"
-    },
-    {
-      "path": "/security/agenticSecurity/sessions/{investigationSession-id}/agentRuns/{agentRun-id}/messages/$count",
-      "method": "GET",
-      "summary": "Get the number of the resource",
-      "resource": "security"
-    },
-    {
-      "path": "/security/agenticSecurity/sessions/{investigationSession-id}/agentRuns/{agentRun-id}/messages/{investigationMessage-id}",
-      "method": "GET",
-      "summary": "Get messages from security",
-      "description": "Read-only investigation messages contained by this run; id maps backend messageId. Supports collection and keyed reads. Message creation is not supported. Collection overflow requires an @odata.nextLink preserving tenant, caller, parent and query context; this schema requirement does not attest r...",
-      "resource": "security"
-    },
-    {
       "path": "/security/agenticSecurity/sessions/{investigationSession-id}/cancel",
       "method": "POST",
       "summary": "Invoke action cancel",
@@ -139622,26 +140286,6 @@
       "method": "GET",
       "summary": "Get agentic input",
       "description": "Get an input reference contained by an agentic session. This operation uses the agentic input resource.",
-      "resource": "security"
-    },
-    {
-      "path": "/security/agenticSecurity/sessions/{investigationSession-id}/messages",
-      "method": "GET",
-      "summary": "Get messages from security",
-      "description": "Read-only aggregate references to the same investigation messages contained by this session's agent runs. id maps backend messageId and is unique across the session; the canonical identity belongs to the owning run. The provider preserves owning-run authorization, list/keyed GET with $select and ...",
-      "resource": "security"
-    },
-    {
-      "path": "/security/agenticSecurity/sessions/{investigationSession-id}/messages/$count",
-      "method": "GET",
-      "summary": "Get the number of the resource",
-      "resource": "security"
-    },
-    {
-      "path": "/security/agenticSecurity/sessions/{investigationSession-id}/messages/{investigationMessage-id}",
-      "method": "GET",
-      "summary": "Get messages from security",
-      "description": "Read-only aggregate references to the same investigation messages contained by this session's agent runs. id maps backend messageId and is unique across the session; the canonical identity belongs to the owning run. The provider preserves owning-run authorization, list/keyed GET with $select and ...",
       "resource": "security"
     },
     {
@@ -142459,6 +143103,42 @@
       "path": "/security/hostSecurityProfiles/{hostSecurityProfile-id}",
       "method": "PATCH",
       "summary": "Update the navigation property hostSecurityProfiles in security",
+      "resource": "security"
+    },
+    {
+      "path": "/security/huntingSavedFunctions",
+      "method": "GET",
+      "summary": "Get huntingSavedFunctions from security",
+      "resource": "security"
+    },
+    {
+      "path": "/security/huntingSavedFunctions",
+      "method": "POST",
+      "summary": "Create new navigation property to huntingSavedFunctions for security",
+      "resource": "security"
+    },
+    {
+      "path": "/security/huntingSavedFunctions/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "security"
+    },
+    {
+      "path": "/security/huntingSavedFunctions/{huntingSavedFunction-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property huntingSavedFunctions for security",
+      "resource": "security"
+    },
+    {
+      "path": "/security/huntingSavedFunctions/{huntingSavedFunction-id}",
+      "method": "GET",
+      "summary": "Get huntingSavedFunctions from security",
+      "resource": "security"
+    },
+    {
+      "path": "/security/huntingSavedFunctions/{huntingSavedFunction-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property huntingSavedFunctions in security",
       "resource": "security"
     },
     {
@@ -165483,7 +166163,7 @@
       "path": "/teams/{team-id}/channels/{channel-id}/messages/{chatMessage-id}",
       "method": "PATCH",
       "summary": "Update chatMessage",
-      "description": "Update a chatMessage object. You can update all the properties of chatMessage in delegated permissions scenarios, except for the policyViolation property and read-only properties. The policyViolation property is the only property that can be updated in application permissions scenarios. Updating ...",
+      "description": "Update a chatMessage object. You can update all the properties of chatMessage in delegated permissions scenarios, except for the policyViolation property and read-only properties. The policyViolation property is the only property that can be updated in application permissions scenarios, except fo...",
       "resource": "teams"
     },
     {
@@ -165549,14 +166229,14 @@
       "path": "/teams/{team-id}/channels/{channel-id}/messages/{chatMessage-id}/replies",
       "method": "GET",
       "summary": "List replies",
-      "description": "List all the replies to a message in a channel of a team. This method lists only the replies of the specified message, if any. To get the message itself, call get channel message.",
+      "description": "List all the replies to a message in a channel of a team or in a chat. This method lists only the replies of the specified message, if any. To get the message itself, call Get chatMessage.",
       "resource": "teams"
     },
     {
       "path": "/teams/{team-id}/channels/{channel-id}/messages/{chatMessage-id}/replies",
       "method": "POST",
-      "summary": "Send replies to a message in a channel",
-      "description": "Send a new reply to a chatMessage in a specified channel.",
+      "summary": "Send replies to a message in a channel or chat",
+      "description": "Send a new reply to a chatMessage in a specified channel or chat.",
       "resource": "teams"
     },
     {
