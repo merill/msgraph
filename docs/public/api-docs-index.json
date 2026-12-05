@@ -1,8 +1,8 @@
 {
   "version": "beta",
-  "generated": "2026-12-04T06:28:40Z",
-  "endpointCount": 6798,
-  "resourceCount": 4834,
+  "generated": "2026-12-05T14:48:54Z",
+  "endpointCount": 6790,
+  "resourceCount": 4830,
   "endpoints": [
     {
       "path": "/accessReviews",
@@ -7714,13 +7714,13 @@
       "method": "PATCH",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All"
         ]
       },
@@ -29551,20 +29551,20 @@
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All",
+          "DeviceManagementManagedDevices.Read.All",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All",
+          "DeviceManagementManagedDevices.Read.All",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ]
       },
       "notes": [
@@ -58733,16 +58733,16 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "Mail.Read",
-          "Mail.ReadBasic"
+          "Mail.ReadBasic",
+          "Mail.Read"
         ],
         "delegatedPersonal": [
-          "Mail.Read",
-          "Mail.ReadBasic"
+          "Mail.ReadBasic",
+          "Mail.Read"
         ],
         "application": [
-          "Mail.Read",
-          "Mail.ReadBasic.All"
+          "Mail.ReadBasic.All",
+          "Mail.Read"
         ]
       },
       "queryParams": [
@@ -87661,48 +87661,6 @@
       }
     },
     {
-      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests",
-      "method": "GET",
-      "permissions": {
-        "delegatedWork": [
-          "ChannelMember.Read.All"
-        ]
-      },
-      "queryParams": [
-        "$select"
-      ]
-    },
-    {
-      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/approve",
-      "method": "POST",
-      "permissions": {
-        "delegatedWork": [
-          "ChannelMember.ReadWrite.All"
-        ]
-      }
-    },
-    {
-      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/reject",
-      "method": "POST",
-      "permissions": {
-        "delegatedWork": [
-          "ChannelMember.ReadWrite.All"
-        ]
-      }
-    },
-    {
-      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
-      "method": "GET",
-      "permissions": {
-        "delegatedWork": [
-          "ChannelMember.Read.All"
-        ]
-      },
-      "queryParams": [
-        "$select"
-      ]
-    },
-    {
       "path": "/teams/{team-id}/channels/{channel-id}/members",
       "method": "GET",
       "permissions": {
@@ -88254,48 +88212,6 @@
           "TeamsAppInstallation.ReadWriteSelfForTeam.All"
         ]
       }
-    },
-    {
-      "path": "/teams/{team-id}/joinRequests",
-      "method": "GET",
-      "permissions": {
-        "delegatedWork": [
-          "TeamMember.Read.All"
-        ]
-      },
-      "queryParams": [
-        "$select"
-      ]
-    },
-    {
-      "path": "/teams/{team-id}/joinRequests/approve",
-      "method": "POST",
-      "permissions": {
-        "delegatedWork": [
-          "TeamMember.ReadWriteNonOwnerRole.All"
-        ]
-      }
-    },
-    {
-      "path": "/teams/{team-id}/joinRequests/reject",
-      "method": "POST",
-      "permissions": {
-        "delegatedWork": [
-          "TeamMember.ReadWriteNonOwnerRole.All"
-        ]
-      }
-    },
-    {
-      "path": "/teams/{team-id}/joinRequests/{teamJoinRequest-id}",
-      "method": "GET",
-      "permissions": {
-        "delegatedWork": [
-          "TeamMember.Read.All"
-        ]
-      },
-      "queryParams": [
-        "$select"
-      ]
     },
     {
       "path": "/teams/{team-id}/members",
@@ -91291,26 +91207,26 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
-          "User.ReadBasic.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "User.ReadBasic.All"
         ],
         "application": [
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
-          "User.Read.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "User.Read.All"
         ]
       },
       "queryParams": [
@@ -91337,17 +91253,17 @@
       "permissions": {
         "delegatedWork": [
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
-          "User.Create"
+          "User.Create",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
-          "User.Create"
+          "User.Create",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ]
       },
       "notes": [
@@ -91505,12 +91421,12 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthMethod-ResourceKey.ReadWrite.All",
-          "User.ReadWrite.All"
+          "User.ReadWrite.All",
+          "UserAuthMethod-ResourceKey.ReadWrite.All"
         ],
         "application": [
-          "UserAuthMethod-ResourceKey.ReadWrite.All",
-          "User.ReadWrite.All"
+          "User.ReadWrite.All",
+          "UserAuthMethod-ResourceKey.ReadWrite.All"
         ]
       }
     },
@@ -91519,8 +91435,8 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "Calendars.ReadBasic",
           "UserAuthMethod-ResourceKey.Read.All",
+          "Calendars.ReadBasic",
           "UserAuthenticationMethod.Read",
           "User.Read",
           "AppRoleAssignment.ReadWrite.All"
@@ -91530,28 +91446,28 @@
           "User.Read"
         ],
         "application": [
-          "Calendars.ReadBasic",
           "UserAuthMethod-ResourceKey.Read.All",
+          "Calendars.ReadBasic",
           "UserAuthenticationMethod.Read",
           "User.Read.All",
-          "Chat.Read.All",
-          "Directory.Read.All"
+          "Directory.Read.All",
+          "Chat.Read.All"
         ]
       },
       "queryParams": [
         "$select",
-        "$expand",
         "$top",
         "$skip",
         "$count",
+        "$expand",
         "$filter",
         "$orderby",
         "$search"
       ],
       "notes": [
+        "To ensure complete results for users with many indirect app role assignments, use the ConsistencyLevel header set to eventual and $count, as described in Advanced query capabilities on Azure AD directory objects. For an example, see Example 1.",
         "These filter clauses can be joined by using the or operator. A filter clause can appear more than once in a query, and it can filter on a different value each time it appears within the query.",
-        "Delta only returns messages within the last eight months. You can use GET /users/{id | user-principal-name}/chats/getAllMessages to retrieve older messages.",
-        "To ensure complete results for users with many indirect app role assignments, use the ConsistencyLevel header set to eventual and $count, as described in Advanced query capabilities on Azure AD directory objects. For an example, see Example 1."
+        "Delta only returns messages within the last eight months. You can use GET /users/{id | user-principal-name}/chats/getAllMessages to retrieve older messages."
       ]
     },
     {
@@ -91575,24 +91491,24 @@
       "permissions": {
         "delegatedWork": [
           "UserAuthMethod-TAP.Read",
-          "UserAuthenticationMethod.ReadWrite.All",
+          "UserAuthMethod-Email.ReadWrite",
           "AppRoleAssignment.ReadWrite.All",
-          "Mail.Send",
+          "UserAuthMethod-Phone.ReadWrite",
           "LicenseAssignment.ReadWrite.All",
           "Sites.ReadWrite.All",
-          "UserAuthMethod-Phone.ReadWrite",
-          "UserAuthMethod-Email.ReadWrite"
+          "Mail.Send",
+          "UserAuthenticationMethod.ReadWrite.All"
         ],
         "delegatedPersonal": [
           "Mail.Send"
         ],
         "application": [
           "UserAuthMethod-TAP.Read.All",
+          "UserAuthenticationMethod.ReadWrite.All",
           "AppRoleAssignment.ReadWrite.All",
-          "Mail.Send",
           "LicenseAssignment.ReadWrite.All",
           "Sites.ReadWrite.All",
-          "UserAuthenticationMethod.ReadWrite.All"
+          "Mail.Send"
         ]
       }
     },
@@ -91902,14 +91818,14 @@
           "TeamsAppInstallation.ReadForUser"
         ],
         "application": [
-          "TeamworkTargetedMessage.Read.All",
-          "TeamsAppInstallation.ReadForUser.All"
+          "TeamsAppInstallation.ReadForUser.All",
+          "TeamworkTargetedMessage.Read.All"
         ]
       },
       "queryParams": [
+        "$select",
         "$filter",
         "$top",
-        "$select",
         "$expand"
       ],
       "notes": [
@@ -92388,16 +92304,16 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ]
       },
       "notes": [
@@ -92411,22 +92327,22 @@
         "delegatedWork": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementManagedDevices.Read.All",
+          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
-          "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementManagedDevices.Read.All",
+          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
-          "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ]
       },
       "notes": [
@@ -92438,16 +92354,16 @@
       "method": "PATCH",
       "permissions": {
         "delegatedWork": [
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All"
         ],
         "application": [
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All"
         ]
       },
       "notes": [
@@ -121321,7 +121237,7 @@
       "properties": [
         {
           "name": "action",
-          "type": "microsoft.graph.security.caseAction"
+          "type": "microsoft.graph.ediscovery.caseAction"
         },
         {
           "name": "completedDateTime",
@@ -121350,7 +121266,7 @@
         },
         {
           "name": "status",
-          "type": "microsoft.graph.security.caseOperationStatus"
+          "type": "microsoft.graph.ediscovery.caseOperationStatus"
         }
       ]
     },
@@ -122093,34 +122009,6 @@
         {
           "name": "teamId",
           "type": "string"
-        }
-      ]
-    },
-    {
-      "name": "channelJoinRequest",
-      "properties": [
-        {
-          "name": "id",
-          "type": "String",
-          "notes": "Read-only"
-        },
-        {
-          "name": "requester",
-          "type": "identitySet",
-          "notes": "Read-only"
-        }
-      ]
-    },
-    {
-      "name": "channelJoinRequestActionResult",
-      "properties": [
-        {
-          "name": "error",
-          "type": "publicError"
-        },
-        {
-          "name": "joinRequestId",
-          "type": "String"
         }
       ]
     },
@@ -132008,7 +131896,7 @@
       "name": "contentInfo",
       "properties": [
         {
-          "name": "contentFormat",
+          "name": "format",
           "type": "String"
         },
         {
@@ -132021,7 +131909,7 @@
         },
         {
           "name": "state",
-          "type": "contentState"
+          "type": "String"
         }
       ]
     },
@@ -133325,16 +133213,16 @@
       "name": "credential",
       "properties": [
         {
-          "name": "fieldId",
+          "name": "displayName",
           "type": "String"
         },
         {
-          "name": "type",
-          "type": "String"
+          "name": "isValid",
+          "type": "Boolean"
         },
         {
-          "name": "value",
-          "type": "String"
+          "name": "lastValidDateTime",
+          "type": "DateTimeOffset"
         }
       ]
     },
@@ -139940,16 +139828,16 @@
           "notes": "Read-only"
         },
         {
+          "name": "Onboarding",
+          "type": ""
+        },
+        {
           "name": "displayName",
           "type": "String"
         },
         {
           "name": "description",
           "type": "String"
-        },
-        {
-          "name": "roleScopeTagIds",
-          "type": "String collection"
         }
       ]
     },
@@ -140121,12 +140009,12 @@
       "name": "deviceCompliancePolicy",
       "properties": [
         {
-          "name": "id",
-          "type": "String"
-        },
-        {
           "name": "roleScopeTagIds",
           "type": "String collection"
+        },
+        {
+          "name": "id",
+          "type": "String"
         },
         {
           "name": "createdDateTime",
@@ -159953,6 +159841,11 @@
           ]
         },
         {
+          "name": "expirationDateTime",
+          "type": "DateTimeOffset",
+          "notes": "Read-only"
+        },
+        {
           "name": "governedTenantId",
           "type": "String",
           "filter": [
@@ -160076,6 +159969,11 @@
             "eq",
             "ne"
           ]
+        },
+        {
+          "name": "requestType",
+          "type": "governanceRequestType",
+          "notes": "Not nullable"
         },
         {
           "name": "status",
@@ -170153,11 +170051,13 @@
       "properties": [
         {
           "name": "id",
-          "type": "String"
+          "type": "String",
+          "notes": "Read-only"
         },
         {
           "name": "expirationDateTime",
-          "type": "DateTimeOffset"
+          "type": "DateTimeOffset",
+          "default": true
         },
         {
           "name": "payloadFileName",
@@ -172972,7 +172872,7 @@
         },
         {
           "name": "contentType",
-          "type": "microsoft.graph.windowsUpdates.bodyType"
+          "type": "bodyType"
         }
       ]
     },
@@ -183852,10 +183752,6 @@
       "name": "mdmWindowsInformationProtectionPolicy",
       "properties": [
         {
-          "name": "id",
-          "type": "String"
-        },
-        {
           "name": "displayName",
           "type": "String"
         },
@@ -183874,6 +183770,10 @@
         {
           "name": "roleScopeTagIds",
           "type": "String collection"
+        },
+        {
+          "name": "id",
+          "type": "String"
         },
         {
           "name": "version",
@@ -187081,35 +186981,11 @@
           "type": "String"
         },
         {
-          "name": "Troubleshooting",
-          "type": ""
-        },
-        {
-          "name": "additionalInformation",
-          "type": "keyValuePair collection"
-        },
-        {
-          "name": "applicationId",
-          "type": "String"
-        },
-        {
-          "name": "correlationId",
-          "type": "String"
-        },
-        {
           "name": "eventDateTime",
           "type": "DateTimeOffset"
         },
         {
-          "name": "eventName",
-          "type": "String"
-        },
-        {
-          "name": "history",
-          "type": "mobileAppTroubleshootingHistoryItem collection"
-        },
-        {
-          "name": "managedDeviceIdentifier",
+          "name": "correlationId",
           "type": "String"
         },
         {
@@ -187117,8 +186993,32 @@
           "type": "deviceManagementTroubleshootingErrorDetails"
         },
         {
+          "name": "eventName",
+          "type": "String"
+        },
+        {
+          "name": "additionalInformation",
+          "type": "keyValuePair collection"
+        },
+        {
+          "name": "managedDeviceIdentifier",
+          "type": "String"
+        },
+        {
+          "name": "deviceId",
+          "type": "String"
+        },
+        {
           "name": "userId",
           "type": "String"
+        },
+        {
+          "name": "applicationId",
+          "type": "String"
+        },
+        {
+          "name": "history",
+          "type": "mobileAppTroubleshootingHistoryItem collection"
         }
       ]
     },
@@ -187436,15 +187336,15 @@
       "name": "modifiedProperty",
       "properties": [
         {
+          "name": "displayName",
+          "type": "String"
+        },
+        {
           "name": "newValue",
-          "type": "microsoft.graph.security.caseManagement.valueProperty"
+          "type": "String"
         },
         {
           "name": "oldValue",
-          "type": "microsoft.graph.security.caseManagement.valueProperty"
-        },
-        {
-          "name": "propertyName",
           "type": "String"
         }
       ]
@@ -193338,7 +193238,8 @@
         },
         {
           "name": "id",
-          "type": "String"
+          "type": "String",
+          "notes": "Read-only"
         },
         {
           "name": "lastActionDateTime",
@@ -193346,7 +193247,8 @@
         },
         {
           "name": "status",
-          "type": "microsoft.graph.longRunningOperationStatus"
+          "type": "String",
+          "notes": "Read-only"
         }
       ]
     },
@@ -200127,24 +200029,20 @@
       "name": "policyAssignment",
       "properties": [
         {
-          "name": "azureAdDeviceId",
-          "type": "String",
-          "notes": "Read-only"
+          "name": "assignmentType",
+          "type": "microsoft.graph.teamsAdministration.assignmentType"
         },
         {
-          "name": "id",
-          "type": "String",
-          "notes": "Read-only"
+          "name": "displayName",
+          "type": "String"
+        },
+        {
+          "name": "groupId",
+          "type": "String"
         },
         {
           "name": "policyId",
-          "type": "String",
-          "notes": "Read-only"
-        },
-        {
-          "name": "policyName",
-          "type": "String",
-          "notes": "Read-only"
+          "type": "String"
         }
       ]
     },
@@ -207742,6 +207640,11 @@
         {
           "name": "policyId",
           "type": "String"
+        },
+        {
+          "name": "relationshipLifetimeInDays",
+          "type": "Int32",
+          "notes": "Read-only"
         }
       ]
     },
@@ -223508,39 +223411,6 @@
       ]
     },
     {
-      "name": "teamJoinRequest",
-      "properties": [
-        {
-          "name": "id",
-          "type": "String",
-          "notes": "Read-only"
-        },
-        {
-          "name": "requester",
-          "type": "identitySet",
-          "notes": "Read-only"
-        },
-        {
-          "name": "sponsors",
-          "type": "identitySet collection",
-          "notes": "Read-only"
-        }
-      ]
-    },
-    {
-      "name": "teamJoinRequestActionResult",
-      "properties": [
-        {
-          "name": "error",
-          "type": "publicError"
-        },
-        {
-          "name": "joinRequestId",
-          "type": "String"
-        }
-      ]
-    },
-    {
       "name": "teamJoiningDisabledEventMessageDetail",
       "properties": [
         {
@@ -226121,6 +225991,10 @@
         {
           "name": "multiTenantApplicationsToProvision",
           "type": "microsoft.graph.multiTenantApplicationsToProvision collection"
+        },
+        {
+          "name": "relationshipLifetimeInDays",
+          "type": "Int32"
         },
         {
           "name": "version",
