@@ -1,8 +1,8 @@
 {
   "version": "beta",
-  "generated": "2026-12-09T19:32:06Z",
-  "endpointCount": 6790,
-  "resourceCount": 4830,
+  "generated": "2026-12-10T21:31:26Z",
+  "endpointCount": 6793,
+  "resourceCount": 4831,
   "endpoints": [
     {
       "path": "/accessReviews",
@@ -7689,18 +7689,18 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementConfiguration.Read.All",
-          "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementConfiguration.Read.All",
+          "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
           "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
-          "DeviceManagementConfiguration.Read.All",
-          "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementConfiguration.Read.All",
+          "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
           "DeviceManagementManagedDevices.ReadWrite.All"
         ]
@@ -29551,20 +29551,20 @@
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ]
       },
       "notes": [
@@ -46239,14 +46239,14 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "Group-Conversation.Read.All",
           "Group.Read.All",
-          "Group.ReadWrite.All"
+          "Group.ReadWrite.All",
+          "Group-Conversation.Read.All"
         ],
         "application": [
-          "Group-Conversation.Read.All",
           "Group.Read.All",
-          "Group.ReadWrite.All"
+          "Group.ReadWrite.All",
+          "Group-Conversation.Read.All"
         ]
       },
       "queryParams": [
@@ -67282,6 +67282,30 @@
       }
     },
     {
+      "path": "/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/Password",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "Policy.Read.AuthenticationMethod"
+        ],
+        "application": [
+          "Policy.Read.AuthenticationMethod"
+        ]
+      }
+    },
+    {
+      "path": "/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/Password",
+      "method": "PATCH",
+      "permissions": {
+        "delegatedWork": [
+          "Policy.ReadWrite.AuthenticationMethod"
+        ],
+        "application": [
+          "Policy.ReadWrite.AuthenticationMethod"
+        ]
+      }
+    },
+    {
       "path": "/policies/authenticationMethodsPolicy/authenticationMethodConfigurations/TemporaryAccessPass",
       "method": "PATCH",
       "permissions": {
@@ -69624,7 +69648,11 @@
         "application": [
           "PrintJob.ReadBasic.All"
         ]
-      }
+      },
+      "queryParams": [
+        "$select",
+        "$expand"
+      ]
     },
     {
       "path": "/print/printers/{id}/jobs/{id}",
@@ -69834,6 +69862,25 @@
           "PullPrintPrinter.ReadWrite.All"
         ]
       }
+    },
+    {
+      "path": "/print/pullPrintPrinters/{pullPrintPrinterId}/jobs",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "PrintJob.ReadBasic"
+        ],
+        "application": [
+          "PrintJob.ReadBasic.All"
+        ]
+      },
+      "queryParams": [
+        "$filter",
+        "$orderby",
+        "$select",
+        "$expand",
+        "$top"
+      ]
     },
     {
       "path": "/print/pullPrintPrinters/{pullPrintPrinterId}/memberSuggestions",
@@ -91213,9 +91260,9 @@
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
+          "User.ReadBasic.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
-          "User.ReadBasic.All"
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.Read.All",
@@ -91224,9 +91271,9 @@
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
+          "User.Read.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
-          "User.Read.All"
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ]
       },
       "queryParams": [
@@ -91252,23 +91299,23 @@
       "method": "POST",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "User.Create",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All",
+          "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementApps.ReadWrite.All"
         ],
         "application": [
-          "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "User.Create",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All",
+          "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementApps.ReadWrite.All"
         ]
       },
       "notes": [
-        "The Microsoft Graph API for Intune requires an active Intune license for the tenant.",
-        "To create external users as part of B2B collaboration with your organization, use the invitation API. To create a customer, citizen, or business partner in Microsoft Entra External ID in external tenants, see Example 4: Create a customer account."
+        "To create external users as part of B2B collaboration with your organization, use the invitation API. To create a customer, citizen, or business partner in Microsoft Entra External ID in external tenants, see Example 4: Create a customer account.",
+        "The Microsoft Graph API for Intune requires an active Intune license for the tenant."
       ]
     },
     {
@@ -91437,9 +91484,9 @@
         "delegatedWork": [
           "UserAuthMethod-ResourceKey.Read.All",
           "Calendars.ReadBasic",
-          "UserAuthenticationMethod.Read",
           "User.Read",
-          "AppRoleAssignment.ReadWrite.All"
+          "AppRoleAssignment.ReadWrite.All",
+          "UserAuthenticationMethod.Read"
         ],
         "delegatedPersonal": [
           "Calendars.ReadBasic",
@@ -91448,9 +91495,9 @@
         "application": [
           "UserAuthMethod-ResourceKey.Read.All",
           "Calendars.ReadBasic",
-          "UserAuthenticationMethod.Read",
           "User.Read.All",
           "Directory.Read.All",
+          "UserAuthenticationMethod.Read",
           "Chat.Read.All"
         ]
       },
@@ -91475,9 +91522,9 @@
       "method": "PATCH",
       "permissions": {
         "delegatedWork": [
+          "UserAuthMethod-Phone.ReadWrite",
           "UserAuthenticationMethod.ReadWrite.All",
-          "UserAuthenticationMethod.ReadWrite",
-          "UserAuthMethod-Phone.ReadWrite"
+          "UserAuthenticationMethod.ReadWrite"
         ],
         "application": [
           "UserAuthenticationMethod.ReadWrite.All",
@@ -91491,24 +91538,24 @@
       "permissions": {
         "delegatedWork": [
           "UserAuthMethod-TAP.Read",
-          "UserAuthMethod-Email.ReadWrite",
-          "AppRoleAssignment.ReadWrite.All",
+          "Mail.Send",
+          "Sites.ReadWrite.All",
           "UserAuthMethod-Phone.ReadWrite",
           "LicenseAssignment.ReadWrite.All",
-          "Sites.ReadWrite.All",
-          "Mail.Send",
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthenticationMethod.ReadWrite.All",
+          "UserAuthMethod-Email.ReadWrite",
+          "AppRoleAssignment.ReadWrite.All"
         ],
         "delegatedPersonal": [
           "Mail.Send"
         ],
         "application": [
           "UserAuthMethod-TAP.Read.All",
-          "UserAuthenticationMethod.ReadWrite.All",
-          "AppRoleAssignment.ReadWrite.All",
-          "LicenseAssignment.ReadWrite.All",
+          "Mail.Send",
           "Sites.ReadWrite.All",
-          "Mail.Send"
+          "UserAuthenticationMethod.ReadWrite.All",
+          "LicenseAssignment.ReadWrite.All",
+          "AppRoleAssignment.ReadWrite.All"
         ]
       }
     },
@@ -91799,8 +91846,8 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "TeamworkTargetedMessage.ReadWrite",
-          "TeamsAppInstallation.ReadWriteSelfForUser"
+          "TeamsAppInstallation.ReadWriteSelfForUser",
+          "TeamworkTargetedMessage.ReadWrite"
         ],
         "application": [
           "TeamsAppInstallation.ReadWriteSelfForUser.All"
@@ -91825,8 +91872,8 @@
       "queryParams": [
         "$select",
         "$filter",
-        "$top",
-        "$expand"
+        "$expand",
+        "$top"
       ],
       "notes": [
         "This API works differently in one or more national clouds. For details, see Implementation differences in national clouds."
@@ -92304,16 +92351,16 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All"
         ],
         "application": [
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All"
         ]
       },
       "notes": [
@@ -92325,24 +92372,24 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.Read.All",
-          "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All"
         ],
         "application": [
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.Read.All",
-          "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All"
         ]
       },
       "notes": [
@@ -115066,6 +115113,10 @@
         },
         {
           "name": "coopEnforcement",
+          "type": "Boolean"
+        },
+        {
+          "name": "extendRefreshTokenLifetime",
           "type": "Boolean"
         },
         {
@@ -195713,6 +195764,29 @@
         {
           "name": "password",
           "type": "String"
+        }
+      ]
+    },
+    {
+      "name": "passwordAuthenticationMethodConfiguration",
+      "properties": [
+        {
+          "name": "allowPasswordChangeAfterSecureSignIn",
+          "type": "Boolean",
+          "notes": "Not nullable"
+        },
+        {
+          "name": "excludeTargets",
+          "type": "excludeTarget collection"
+        },
+        {
+          "name": "id",
+          "type": "String",
+          "notes": "Read-only"
+        },
+        {
+          "name": "state",
+          "type": "authenticationMethodState"
         }
       ]
     },
