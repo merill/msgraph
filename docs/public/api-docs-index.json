@@ -1,8 +1,8 @@
 {
   "version": "beta",
-  "generated": "2026-12-14T06:03:38Z",
+  "generated": "2026-12-15T06:01:58Z",
   "endpointCount": 6800,
-  "resourceCount": 4838,
+  "resourceCount": 4839,
   "endpoints": [
     {
       "path": "/accessReviews",
@@ -100866,6 +100866,35 @@
       ]
     },
     {
+      "name": "alertGroupingConfiguration",
+      "properties": [
+        {
+          "name": "groupByAlertFields",
+          "type": "microsoft.graph.security.alertGroupingFields"
+        },
+        {
+          "name": "groupByCustomFields",
+          "type": "String collection"
+        },
+        {
+          "name": "groupByEntities",
+          "type": "microsoft.graph.security.incidentGroupingEntityTypes"
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean"
+        },
+        {
+          "name": "lookbackDuration",
+          "type": "Duration"
+        },
+        {
+          "name": "matchingMethod",
+          "type": "microsoft.graph.security.alertGroupingMatchingMethod"
+        }
+      ]
+    },
+    {
       "name": "alertHistoryState",
       "properties": [
         {
@@ -121395,7 +121424,7 @@
       "properties": [
         {
           "name": "action",
-          "type": "microsoft.graph.ediscovery.caseAction"
+          "type": "microsoft.graph.security.caseAction"
         },
         {
           "name": "completedDateTime",
@@ -121424,7 +121453,7 @@
         },
         {
           "name": "status",
-          "type": "microsoft.graph.ediscovery.caseOperationStatus"
+          "type": "microsoft.graph.security.caseOperationStatus"
         }
       ]
     },
@@ -146248,6 +146277,14 @@
       "name": "deviceManagementScript",
       "properties": [
         {
+          "name": "enforceSignatureCheck",
+          "type": "Boolean"
+        },
+        {
+          "name": "runAs32Bit",
+          "type": "Boolean"
+        },
+        {
           "name": "id",
           "type": "String"
         },
@@ -146278,20 +146315,12 @@
           "type": "runAsAccountType"
         },
         {
-          "name": "enforceSignatureCheck",
-          "type": "Boolean"
-        },
-        {
           "name": "fileName",
           "type": "String"
         },
         {
           "name": "roleScopeTagIds",
           "type": "String collection"
-        },
-        {
-          "name": "runAs32Bit",
-          "type": "Boolean"
         }
       ]
     },
@@ -166227,6 +166256,10 @@
       "name": "incidentConfiguration",
       "properties": [
         {
+          "name": "alertGroupingConfiguration",
+          "type": "microsoft.graph.security.alertGroupingConfiguration"
+        },
+        {
           "name": "isExcludedFromIncidentCorrelation",
           "type": "Boolean"
         }
@@ -170368,11 +170401,13 @@
       "properties": [
         {
           "name": "id",
-          "type": "String"
+          "type": "String",
+          "notes": "Read-only"
         },
         {
           "name": "expirationDateTime",
-          "type": "DateTimeOffset"
+          "type": "DateTimeOffset",
+          "default": true
         },
         {
           "name": "payloadFileName",
@@ -173187,7 +173222,7 @@
         },
         {
           "name": "contentType",
-          "type": "microsoft.graph.windowsUpdates.bodyType"
+          "type": "bodyType"
         }
       ]
     },
@@ -184067,6 +184102,10 @@
       "name": "mdmWindowsInformationProtectionPolicy",
       "properties": [
         {
+          "name": "id",
+          "type": "String"
+        },
+        {
           "name": "displayName",
           "type": "String"
         },
@@ -184085,10 +184124,6 @@
         {
           "name": "roleScopeTagIds",
           "type": "String collection"
-        },
-        {
-          "name": "id",
-          "type": "String"
         },
         {
           "name": "version",
@@ -187681,15 +187716,15 @@
       "name": "modifiedProperty",
       "properties": [
         {
-          "name": "displayName",
-          "type": "String"
-        },
-        {
           "name": "newValue",
-          "type": "String"
+          "type": "microsoft.graph.security.caseManagement.valueProperty"
         },
         {
           "name": "oldValue",
+          "type": "microsoft.graph.security.caseManagement.valueProperty"
+        },
+        {
+          "name": "propertyName",
           "type": "String"
         }
       ]
