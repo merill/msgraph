@@ -1,8 +1,8 @@
 {
   "version": "beta",
-  "generated": "2026-12-15T06:01:58Z",
+  "generated": "2026-12-16T06:01:36Z",
   "endpointCount": 6800,
-  "resourceCount": 4839,
+  "resourceCount": 4842,
   "endpoints": [
     {
       "path": "/accessReviews",
@@ -100350,6 +100350,39 @@
       ]
     },
     {
+      "name": "aiAgentEntityMapping",
+      "properties": [
+        {
+          "name": "agentIdColumn",
+          "type": "String"
+        },
+        {
+          "name": "agentIdTypeColumn",
+          "type": "String"
+        },
+        {
+          "name": "agentNameColumn",
+          "type": "String"
+        },
+        {
+          "name": "hostingPlatformTypeColumn",
+          "type": "String"
+        },
+        {
+          "name": "instructionsColumn",
+          "type": "String"
+        },
+        {
+          "name": "tenantIdColumn",
+          "type": "String"
+        },
+        {
+          "name": "vendorColumn",
+          "type": "String"
+        }
+      ]
+    },
+    {
       "name": "aiAgentEvidence",
       "properties": [
         {
@@ -132153,7 +132186,7 @@
       "name": "contentInfo",
       "properties": [
         {
-          "name": "format",
+          "name": "contentFormat",
           "type": "String"
         },
         {
@@ -132166,7 +132199,7 @@
         },
         {
           "name": "state",
-          "type": "String"
+          "type": "contentState"
         }
       ]
     },
@@ -133470,16 +133503,16 @@
       "name": "credential",
       "properties": [
         {
-          "name": "fieldId",
+          "name": "displayName",
           "type": "String"
         },
         {
-          "name": "type",
-          "type": "String"
+          "name": "isValid",
+          "type": "Boolean"
         },
         {
-          "name": "value",
-          "type": "String"
+          "name": "lastValidDateTime",
+          "type": "DateTimeOffset"
         }
       ]
     },
@@ -140106,16 +140139,16 @@
           "notes": "Read-only"
         },
         {
+          "name": "Onboarding",
+          "type": ""
+        },
+        {
           "name": "displayName",
           "type": "String"
         },
         {
           "name": "description",
           "type": "String"
-        },
-        {
-          "name": "roleScopeTagIds",
-          "type": "String collection"
         }
       ]
     },
@@ -146277,14 +146310,6 @@
       "name": "deviceManagementScript",
       "properties": [
         {
-          "name": "enforceSignatureCheck",
-          "type": "Boolean"
-        },
-        {
-          "name": "runAs32Bit",
-          "type": "Boolean"
-        },
-        {
           "name": "id",
           "type": "String"
         },
@@ -146315,12 +146340,20 @@
           "type": "runAsAccountType"
         },
         {
+          "name": "enforceSignatureCheck",
+          "type": "Boolean"
+        },
+        {
           "name": "fileName",
           "type": "String"
         },
         {
           "name": "roleScopeTagIds",
           "type": "String collection"
+        },
+        {
+          "name": "runAs32Bit",
+          "type": "Boolean"
         }
       ]
     },
@@ -148517,6 +148550,10 @@
         },
         {
           "name": "hostIpAddressColumn",
+          "type": "String"
+        },
+        {
+          "name": "ipAddressColumn",
           "type": "String"
         },
         {
@@ -154472,6 +154509,10 @@
           "type": "microsoft.graph.security.accountEntityMapping collection"
         },
         {
+          "name": "aiAgents",
+          "type": "microsoft.graph.security.aiAgentEntityMapping collection"
+        },
+        {
           "name": "amazonResources",
           "type": "microsoft.graph.security.amazonResourceEntityMapping collection"
         },
@@ -154524,12 +154565,20 @@
           "type": "microsoft.graph.security.processEntityMapping collection"
         },
         {
+          "name": "registryKeys",
+          "type": "microsoft.graph.security.registryKeyEntityMapping collection"
+        },
+        {
           "name": "registryValues",
           "type": "microsoft.graph.security.registryValueEntityMapping collection"
         },
         {
           "name": "securityGroups",
           "type": "microsoft.graph.security.securityGroupEntityMapping collection"
+        },
+        {
+          "name": "teamsMessages",
+          "type": "microsoft.graph.security.teamsMessageEntityMapping collection"
         },
         {
           "name": "urls",
@@ -157901,11 +157950,11 @@
       "name": "fileHash",
       "properties": [
         {
-          "name": "algorithm",
-          "type": "microsoft.graph.security.fileHashAlgorithm"
+          "name": "hashType",
+          "type": "fileHashType enum"
         },
         {
-          "name": "value",
+          "name": "hashValue",
           "type": "String"
         }
       ]
@@ -187716,15 +187765,15 @@
       "name": "modifiedProperty",
       "properties": [
         {
+          "name": "displayName",
+          "type": "String"
+        },
+        {
           "name": "newValue",
-          "type": "microsoft.graph.security.caseManagement.valueProperty"
+          "type": "String"
         },
         {
           "name": "oldValue",
-          "type": "microsoft.graph.security.caseManagement.valueProperty"
-        },
-        {
-          "name": "propertyName",
           "type": "String"
         }
       ]
@@ -193618,7 +193667,8 @@
         },
         {
           "name": "id",
-          "type": "String"
+          "type": "String",
+          "notes": "Read-only"
         },
         {
           "name": "lastActionDateTime",
@@ -193626,7 +193676,8 @@
         },
         {
           "name": "status",
-          "type": "microsoft.graph.longRunningOperationStatus"
+          "type": "String",
+          "notes": "Read-only"
         }
       ]
     },
@@ -200430,24 +200481,20 @@
       "name": "policyAssignment",
       "properties": [
         {
-          "name": "azureAdDeviceId",
-          "type": "String",
-          "notes": "Read-only"
+          "name": "assignmentType",
+          "type": "microsoft.graph.teamsAdministration.assignmentType"
         },
         {
-          "name": "id",
-          "type": "String",
-          "notes": "Read-only"
+          "name": "displayName",
+          "type": "String"
+        },
+        {
+          "name": "groupId",
+          "type": "String"
         },
         {
           "name": "policyId",
-          "type": "String",
-          "notes": "Read-only"
-        },
-        {
-          "name": "policyName",
-          "type": "String",
-          "notes": "Read-only"
+          "type": "String"
         }
       ]
     },
@@ -207644,6 +207691,19 @@
         {
           "name": "authenticationMethodsRegistrationCampaign",
           "type": "authenticationMethodsRegistrationCampaign"
+        }
+      ]
+    },
+    {
+      "name": "registryKeyEntityMapping",
+      "properties": [
+        {
+          "name": "hiveColumn",
+          "type": "String"
+        },
+        {
+          "name": "keyColumn",
+          "type": "String"
         }
       ]
     },
@@ -224369,6 +224429,39 @@
       ]
     },
     {
+      "name": "teamsMessageEntityMapping",
+      "properties": [
+        {
+          "name": "deliveryActionColumn",
+          "type": "String"
+        },
+        {
+          "name": "deliveryLocationColumn",
+          "type": "String"
+        },
+        {
+          "name": "messageIdColumn",
+          "type": "String"
+        },
+        {
+          "name": "senderFromAddressColumn",
+          "type": "String"
+        },
+        {
+          "name": "subjectColumn",
+          "type": "String"
+        },
+        {
+          "name": "teamsMessageSourceIdColumn",
+          "type": "String"
+        },
+        {
+          "name": "threadIdColumn",
+          "type": "String"
+        }
+      ]
+    },
+    {
       "name": "teamsMessageEvidence",
       "properties": [
         {
@@ -239470,8 +239563,8 @@
       "name": "win32LobAppAutoUpdateSettings",
       "properties": [
         {
-          "name": "autoUpdateSupersededApps",
-          "type": "win32LobAppAutoUpdateSupersededApps"
+          "name": "autoUpdateSupersededAppsState",
+          "type": "win32LobAutoUpdateSupersededAppsState"
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "version": "beta",
-  "generated": "2026-12-15T06:01:46Z",
-  "count": 30375,
+  "generated": "2026-12-16T06:01:24Z",
+  "count": 30524,
   "endpoints": [
     {
       "path": "/accessReviewDecisions",
@@ -955,6 +955,134 @@
       "method": "GET",
       "summary": "Get referencedInternalMonitors from admin",
       "description": "The monitors in the template's tenant that reference this version. Read-only; end users can't add or remove references directly. Supports $expand.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants",
+      "method": "DELETE",
+      "summary": "Delete navigation property externalTenants for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants",
+      "method": "GET",
+      "summary": "Get externalTenants from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants",
+      "method": "PATCH",
+      "summary": "Update the navigation property externalTenants in admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationDrifts",
+      "method": "GET",
+      "summary": "Get configurationDrifts from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationDrifts/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationDrifts/{externalConfigurationDrift-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property configurationDrifts for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationDrifts/{externalConfigurationDrift-id}",
+      "method": "GET",
+      "summary": "Get configurationDrifts from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitoringResults",
+      "method": "GET",
+      "summary": "Get configurationMonitoringResults from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitoringResults/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitoringResults/{externalConfigurationMonitoringResult-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property configurationMonitoringResults for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitoringResults/{externalConfigurationMonitoringResult-id}",
+      "method": "GET",
+      "summary": "Get configurationMonitoringResults from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors",
+      "method": "GET",
+      "summary": "Get configurationMonitors from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors",
+      "method": "POST",
+      "summary": "Create new navigation property to configurationMonitors for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property configurationMonitors for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}",
+      "method": "GET",
+      "summary": "Get configurationMonitors from admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property configurationMonitors in admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}/baseline",
+      "method": "DELETE",
+      "summary": "Delete navigation property baseline for admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}/baseline",
+      "method": "GET",
+      "summary": "Get baseline from admin",
+      "description": "A complex object that contains details of at least one resource and one property associated with the resource to be monitored. Supports $expand.",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}/baseline",
+      "method": "PATCH",
+      "summary": "Update the navigation property baseline in admin",
+      "resource": "admin"
+    },
+    {
+      "path": "/admin/configurationManagement/externalTenants/configurationMonitors/{externalConfigurationMonitor-id}/template",
+      "method": "GET",
+      "summary": "Get template from admin",
+      "description": "The template version referenced by the monitor. Supply templateId and version inline when creating a template-linked monitor. Supports $expand; cross-tenant expansion requires $select=version,templateId. Direct writes to the /template navigation endpoint aren't supported.",
       "resource": "admin"
     },
     {
@@ -27761,6 +27889,44 @@
       "resource": "devicemanagement"
     },
     {
+      "path": "/deviceManagement/deviceESimStatuses",
+      "method": "GET",
+      "summary": "Get deviceESimStatuses from deviceManagement",
+      "description": "The collection of eSIM statuses for managed devices.",
+      "resource": "devicemanagement"
+    },
+    {
+      "path": "/deviceManagement/deviceESimStatuses",
+      "method": "POST",
+      "summary": "Create new navigation property to deviceESimStatuses for deviceManagement",
+      "resource": "devicemanagement"
+    },
+    {
+      "path": "/deviceManagement/deviceESimStatuses/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "devicemanagement"
+    },
+    {
+      "path": "/deviceManagement/deviceESimStatuses/{deviceESimStatus-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property deviceESimStatuses for deviceManagement",
+      "resource": "devicemanagement"
+    },
+    {
+      "path": "/deviceManagement/deviceESimStatuses/{deviceESimStatus-id}",
+      "method": "GET",
+      "summary": "Get deviceESimStatuses from deviceManagement",
+      "description": "The collection of eSIM statuses for managed devices.",
+      "resource": "devicemanagement"
+    },
+    {
+      "path": "/deviceManagement/deviceESimStatuses/{deviceESimStatus-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property deviceESimStatuses in deviceManagement",
+      "resource": "devicemanagement"
+    },
+    {
       "path": "/deviceManagement/deviceEnrollmentConfigurations",
       "method": "GET",
       "summary": "Get deviceEnrollmentConfigurations from deviceManagement",
@@ -42531,7 +42697,7 @@
       "path": "/directory/tenantGovernance/governanceRequests",
       "method": "POST",
       "summary": "Create governanceRequest",
-      "description": "Create a new governanceRequest to establish a governance relationship with a governed tenant. The governed tenant can then accept or reject the request.",
+      "description": "Create a governanceRequest to establish a governance relationship with a governed tenant or request renewal of an active relationship. The governed tenant can then accept or reject the request.",
       "resource": "directory"
     },
     {
@@ -42557,7 +42723,7 @@
       "path": "/directory/tenantGovernance/governanceRequests/{governanceRequest-id}",
       "method": "PATCH",
       "summary": "Update governanceRequest",
-      "description": "Update the status property of a governanceRequest to accept or reject the governance request. Only the governed tenant can update the request status.",
+      "description": "Update the status property of a governanceRequest to accept or reject the governance request. Only the governed tenant can update the request status. Accepting an initial request creates a governance relationship. Accepting a renewal request renews the existing relationship. If the policy defines...",
       "resource": "directory"
     },
     {
@@ -76145,6 +76311,26 @@
       "resource": "groups"
     },
     {
+      "path": "/groups/{group-id}/sponsorOf",
+      "method": "GET",
+      "summary": "List sponsorOf",
+      "description": "Get the directory objects that a group directly sponsors. Sponsored objects can include applications, service principals, users, and their derived types. This operation isn't transitive. It doesn't expand group members or include objects sponsored separately by those members. To discover objects ...",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/sponsorOf/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/sponsorOf/{directoryObject-id}",
+      "method": "GET",
+      "summary": "Get sponsorOf from groups",
+      "description": "The directory objects that the group directly sponsors. Can include applications, service principals, users, and their derived types. Doesn't include objects sponsored separately by group members. Read-only.",
+      "resource": "groups"
+    },
+    {
       "path": "/groups/{group-id}/subscribeByMail",
       "method": "POST",
       "summary": "Invoke action subscribeByMail",
@@ -76396,6 +76582,54 @@
       "method": "PUT",
       "summary": "Update contentStream for the navigation property filesFolder in groups",
       "description": "The content stream, if the item represents a file.",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in groups",
       "resource": "groups"
     },
     {
@@ -77699,6 +77933,54 @@
       "resource": "groups"
     },
     {
+      "path": "/groups/{group-id}/team/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests/{teamJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests/{teamJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/joinRequests/{teamJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in groups",
+      "resource": "groups"
+    },
+    {
       "path": "/groups/{group-id}/team/members",
       "method": "GET",
       "summary": "Get members from groups",
@@ -78072,6 +78354,54 @@
       "method": "PUT",
       "summary": "Update contentStream for the navigation property filesFolder in groups",
       "description": "The content stream, if the item represents a file.",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from groups",
+      "resource": "groups"
+    },
+    {
+      "path": "/groups/{group-id}/team/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in groups",
       "resource": "groups"
     },
     {
@@ -82036,6 +82366,88 @@
       "method": "POST",
       "summary": "Invoke action restore",
       "description": "Restore a deleted countryNamedLocation object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans",
+      "method": "GET",
+      "summary": "List Conditional Access policy plans",
+      "description": "Retrieve a list of conditionalAccessPolicyPlan objects and their properties.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans",
+      "method": "POST",
+      "summary": "Create conditionalAccessPolicyPlan",
+      "description": "Create a new conditionalAccessPolicyPlan object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}",
+      "method": "DELETE",
+      "summary": "Delete conditionalAccessPolicyPlan",
+      "description": "Delete a conditionalAccessPolicyPlan object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}",
+      "method": "GET",
+      "summary": "Get conditionalAccessPolicyPlan",
+      "description": "Retrieve the properties and relationships of a conditionalAccessPolicyPlan object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}",
+      "method": "PATCH",
+      "summary": "Update conditionalAccessPolicyPlan",
+      "description": "Update the properties of a conditionalAccessPolicyPlan object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}/rules",
+      "method": "GET",
+      "summary": "List conditionalAccessPolicyRule objects",
+      "description": "Retrieve a list of conditionalAccessPolicyRule objects in a specified Conditional Access policy plan.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}/rules",
+      "method": "POST",
+      "summary": "Create conditionalAccessPolicyRule",
+      "description": "Create a new conditionalAccessPolicyRule object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}/rules/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}/rules/{conditionalAccessPolicyRule-id}",
+      "method": "DELETE",
+      "summary": "Delete conditionalAccessPolicyRule",
+      "description": "Delete a conditionalAccessPolicyRule object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}/rules/{conditionalAccessPolicyRule-id}",
+      "method": "GET",
+      "summary": "Get conditionalAccessPolicyRule",
+      "description": "Retrieve the properties and relationships of a conditionalAccessPolicyRule object.",
+      "resource": "identity"
+    },
+    {
+      "path": "/identity/conditionalAccess/plans/{conditionalAccessPolicyPlan-id}/rules/{conditionalAccessPolicyRule-id}",
+      "method": "PATCH",
+      "summary": "Update conditionalAccessPolicyRule",
+      "description": "Update the properties of a conditionalAccessPolicyRule object.",
       "resource": "identity"
     },
     {
@@ -103654,6 +104066,12 @@
       "resource": "me"
     },
     {
+      "path": "/me/accessibleTenants",
+      "method": "GET",
+      "summary": "Get accessibleTenants from me",
+      "resource": "me"
+    },
+    {
       "path": "/me/activities",
       "method": "GET",
       "summary": "Get activities from me",
@@ -107441,7 +107859,7 @@
       "path": "/me/communications",
       "method": "GET",
       "summary": "Get communications from me",
-      "description": "The user's communications settings on Teams.",
+      "description": "The user's communications settings on Teams. The userCloudCommunication resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use Get-CsUserCallingSettings to view delegates and delegators instead.",
       "resource": "me"
     },
     {
@@ -107472,7 +107890,7 @@
     {
       "path": "/me/communications/callSettings/delegates",
       "method": "GET",
-      "summary": "List delegates",
+      "summary": "List delegates (deprecated)",
       "description": "Get a list of all delegates for a user.",
       "resource": "me"
     },
@@ -107497,7 +107915,7 @@
     {
       "path": "/me/communications/callSettings/delegates/{delegationSettings-id}",
       "method": "GET",
-      "summary": "Get delegationSettings",
+      "summary": "Get delegationSettings (deprecated)",
       "description": "Read the properties and relationships of a delegationSettings object.",
       "resource": "me"
     },
@@ -107510,7 +107928,7 @@
     {
       "path": "/me/communications/callSettings/delegators",
       "method": "GET",
-      "summary": "List delegators",
+      "summary": "List delegators (deprecated)",
       "description": "Get a list of all delegators for a user.",
       "resource": "me"
     },
@@ -129369,8 +129787,8 @@
     {
       "path": "/print/pullPrintPrinters/{pullPrintPrinter-id}/jobs",
       "method": "GET",
-      "summary": "Get jobs from print",
-      "description": "The list of jobs that are queued for printing by the printer/printerShare.",
+      "summary": "List jobs",
+      "description": "Get a list of the print jobs that are queued for a pullPrintPrinter. Jobs sent to a pull print printer are held until a user releases them at a member printer.",
       "resource": "print"
     },
     {
@@ -143108,13 +143526,15 @@
     {
       "path": "/security/huntingSavedFunctions",
       "method": "GET",
-      "summary": "Get huntingSavedFunctions from security",
+      "summary": "List huntingSavedFunctions",
+      "description": "Get the huntingSavedFunction objects accessible to the caller. The collection contains saved-function metadata without body. To retrieve a function's Kusto Query Language (KQL) body before editing, get the function by ID. Delegated calls respect the signed-in user's existing Defender hunting acce...",
       "resource": "security"
     },
     {
       "path": "/security/huntingSavedFunctions",
       "method": "POST",
-      "summary": "Create new navigation property to huntingSavedFunctions for security",
+      "summary": "Create huntingSavedFunction",
+      "description": "Create a huntingSavedFunction with a caller-provided, immutable ID. Delegated calls respect the signed-in user's existing Defender hunting access. Application-only callers can create only shared organizational functions and must set isShared to true.",
       "resource": "security"
     },
     {
@@ -143133,6 +143553,7 @@
       "path": "/security/huntingSavedFunctions/{huntingSavedFunction-id}",
       "method": "GET",
       "summary": "Get huntingSavedFunctions from security",
+      "description": "Saved advanced hunting functions accessible to the caller. Application-only callers can access only shared organizational functions.",
       "resource": "security"
     },
     {
@@ -144154,7 +144575,7 @@
       "path": "/security/microsoft.graph.security.getHuntingSchema()",
       "method": "GET",
       "summary": "Invoke function getHuntingSchema",
-      "description": "Retrieve the advanced hunting schema accessible to the signed-in user, including the tables and functions the user is authorized to query and invoke in advanced hunting with Microsoft Defender XDR. The returned schema reflects the user's effective permissions. Each user within a tenant may have a...",
+      "description": "Retrieve the advanced hunting schema accessible to the caller, including tables and functions available for advanced hunting with Microsoft Defender XDR. This API supports delegated access on behalf of a signed-in user and application-only access without a signed-in user. For delegated access, th...",
       "resource": "security"
     },
     {
@@ -160483,7 +160904,7 @@
       "path": "/storage/fileStorage/containerTypeRegistrations/{fileStorageContainerTypeRegistration-id}",
       "method": "PATCH",
       "summary": "Create fileStorageContainerTypeRegistration",
-      "description": "Create or replace a fileStorageContainerTypeRegistration object. This method registers a fileStorageContainerType in the tenant. For standard containers, billing must be valid for the registration to complete successfully. Settings can't be modified during registration.",
+      "description": "Create or replace a fileStorageContainerTypeRegistration object. This method registers a fileStorageContainerType in the tenant. For container type registration and application permission grant limits, see SharePoint Embedded limits. For standard containers, billing must be valid for the registra...",
       "resource": "storage"
     },
     {
@@ -162207,6 +162628,54 @@
       "resource": "teamtemplatedefinition"
     },
     {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
       "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinedUsers",
       "method": "GET",
       "summary": "Get joinedUsers from teamTemplateDefinition",
@@ -163507,6 +163976,54 @@
       "resource": "teamtemplatedefinition"
     },
     {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests/{teamJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests/{teamJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/joinRequests/{teamJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
       "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/members",
       "method": "GET",
       "summary": "Get members from teamTemplateDefinition",
@@ -163880,6 +164397,54 @@
       "method": "PUT",
       "summary": "Update contentStream for the navigation property filesFolder in teamTemplateDefinition",
       "description": "The content stream, if the item represents a file.",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamTemplateDefinition",
+      "resource": "teamtemplatedefinition"
+    },
+    {
+      "path": "/teamTemplateDefinition/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamTemplateDefinition",
       "resource": "teamtemplatedefinition"
     },
     {
@@ -166001,6 +166566,54 @@
       "resource": "teams"
     },
     {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teams",
+      "resource": "teams"
+    },
+    {
       "path": "/teams/{team-id}/channels/{channel-id}/joinedUsers",
       "method": "GET",
       "summary": "Get joinedUsers from teams",
@@ -167315,6 +167928,54 @@
       "resource": "teams"
     },
     {
+      "path": "/teams/{team-id}/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests/{teamJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests/{teamJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/joinRequests/{teamJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teams",
+      "resource": "teams"
+    },
+    {
       "path": "/teams/{team-id}/members",
       "method": "GET",
       "summary": "List members of team",
@@ -167692,6 +168353,54 @@
       "method": "PUT",
       "summary": "Update contentStream for the navigation property filesFolder in teams",
       "description": "The content stream, if the item represents a file.",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teams",
+      "resource": "teams"
+    },
+    {
+      "path": "/teams/{team-id}/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teams",
       "resource": "teams"
     },
     {
@@ -169878,6 +170587,54 @@
       "resource": "teamwork"
     },
     {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamwork",
+      "resource": "teamwork"
+    },
+    {
       "path": "/teamwork/deletedTeams/{deletedTeam-id}/channels/{channel-id}/joinedUsers",
       "method": "GET",
       "summary": "Get joinedUsers from teamwork",
@@ -171656,6 +172413,54 @@
       "resource": "teamwork"
     },
     {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamwork",
+      "resource": "teamwork"
+    },
+    {
       "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/channels/{channel-id}/joinedUsers",
       "method": "GET",
       "summary": "Get joinedUsers from teamwork",
@@ -172956,6 +173761,54 @@
       "resource": "teamwork"
     },
     {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests/{teamJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests/{teamJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/joinRequests/{teamJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamwork",
+      "resource": "teamwork"
+    },
+    {
       "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/members",
       "method": "GET",
       "summary": "Get members from teamwork",
@@ -173329,6 +174182,54 @@
       "method": "PUT",
       "summary": "Update contentStream for the navigation property filesFolder in teamwork",
       "description": "The content stream, if the item represents a file.",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests",
+      "method": "POST",
+      "summary": "Create new navigation property to joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/$count",
+      "method": "GET",
+      "summary": "Get the number of the resource",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/approve",
+      "method": "POST",
+      "summary": "Invoke action approve",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/reject",
+      "method": "POST",
+      "summary": "Invoke action reject",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "DELETE",
+      "summary": "Delete navigation property joinRequests for teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "GET",
+      "summary": "Get joinRequests from teamwork",
+      "resource": "teamwork"
+    },
+    {
+      "path": "/teamwork/teamTemplates/{teamTemplate-id}/definitions/{teamTemplateDefinition-id}/teamDefinition/primaryChannel/joinRequests/{channelJoinRequest-id}",
+      "method": "PATCH",
+      "summary": "Update the navigation property joinRequests in teamwork",
       "resource": "teamwork"
     },
     {
@@ -175340,6 +176241,13 @@
       "path": "/tenantRelationships/delegatedAdminCustomers/$count",
       "method": "GET",
       "summary": "Get the number of the resource",
+      "resource": "tenantrelationships"
+    },
+    {
+      "path": "/tenantRelationships/delegatedAdminCustomers/filterByCurrentUser()",
+      "method": "GET",
+      "summary": "Invoke function filterByCurrentUser",
+      "description": "Get the delegatedAdminCustomer objects that the signed-in organizational user can administer through Granular Delegated Admin Privileges (GDAP). Optionally select viewpoint to retrieve the user's distinct assigned role definition IDs for each customer. The function includes customers with qualify...",
       "resource": "tenantrelationships"
     },
     {
@@ -179421,6 +180329,12 @@
       "resource": "users"
     },
     {
+      "path": "/users/{user-id}/accessibleTenants",
+      "method": "GET",
+      "summary": "Get accessibleTenants from users",
+      "resource": "users"
+    },
+    {
       "path": "/users/{user-id}/activities",
       "method": "GET",
       "summary": "Get activities from users",
@@ -183225,7 +184139,7 @@
       "path": "/users/{user-id}/communications",
       "method": "GET",
       "summary": "Get communications from users",
-      "description": "The user's communications settings on Teams.",
+      "description": "The user's communications settings on Teams. The userCloudCommunication resource is deprecated and will stop returning data on December 31, 2026. For administrative scenarios, use Get-CsUserCallingSettings to view delegates and delegators instead.",
       "resource": "users"
     },
     {
