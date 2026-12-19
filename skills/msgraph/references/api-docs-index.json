@@ -1,8 +1,8 @@
 {
   "version": "beta",
-  "generated": "2026-12-18T06:01:42Z",
-  "endpointCount": 6809,
-  "resourceCount": 4852,
+  "generated": "2026-12-19T06:01:37Z",
+  "endpointCount": 6817,
+  "resourceCount": 4875,
   "endpoints": [
     {
       "path": "/accessReviews",
@@ -7716,13 +7716,13 @@
       "permissions": {
         "delegatedWork": [
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ]
       },
       "notes": [
@@ -29550,22 +29550,22 @@
         "delegatedWork": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ]
       },
       "notes": [
@@ -29577,16 +29577,16 @@
       "method": "PATCH",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
-          "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementApps.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All"
+          "DeviceManagementManagedDevices.ReadWrite.All",
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ]
       },
       "notes": [
@@ -41583,12 +41583,12 @@
       "method": "PATCH",
       "permissions": {
         "delegatedWork": [
-          "Files.ReadWrite.All",
-          "Files.Read.All"
+          "Files.Read.All",
+          "Files.ReadWrite.All"
         ],
         "application": [
-          "Files.ReadWrite.All",
-          "Files.Read.All"
+          "Files.Read.All",
+          "Files.ReadWrite.All"
         ]
       }
     },
@@ -46277,14 +46277,14 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "Group-Conversation.Read.All",
           "Group.Read.All",
-          "Group.ReadWrite.All"
+          "Group.ReadWrite.All",
+          "Group-Conversation.Read.All"
         ],
         "application": [
-          "Group-Conversation.Read.All",
           "Group.Read.All",
-          "Group.ReadWrite.All"
+          "Group.ReadWrite.All",
+          "Group-Conversation.Read.All"
         ]
       },
       "queryParams": [
@@ -58777,16 +58777,16 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "Mail.Read",
-          "Mail.ReadBasic"
+          "Mail.ReadBasic",
+          "Mail.Read"
         ],
         "delegatedPersonal": [
-          "Mail.Read",
-          "Mail.ReadBasic"
+          "Mail.ReadBasic",
+          "Mail.Read"
         ],
         "application": [
-          "Mail.Read",
-          "Mail.ReadBasic.All"
+          "Mail.ReadBasic.All",
+          "Mail.Read"
         ]
       },
       "queryParams": [
@@ -65322,25 +65322,25 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All",
+          "DeviceManagementConfiguration.Read.All",
+          "DeviceManagementConfiguration.ReadWrite.All",
           "User.Read",
           "Organization.Read.All",
           "Directory.Read.All",
           "Organization.ReadWrite.All",
-          "Directory.ReadWrite.All",
+          "Directory.ReadWrite.All"
+        ],
+        "application": [
           "DeviceManagementServiceConfig.Read.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.Read.All",
-          "DeviceManagementConfiguration.ReadWrite.All"
-        ],
-        "application": [
+          "DeviceManagementConfiguration.ReadWrite.All",
           "Organization.Read.All",
           "Directory.Read.All",
           "Organization.ReadWrite.All",
-          "Directory.ReadWrite.All",
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
-          "DeviceManagementConfiguration.Read.All",
-          "DeviceManagementConfiguration.ReadWrite.All"
+          "Directory.ReadWrite.All"
         ]
       },
       "queryParams": [
@@ -65421,25 +65421,25 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
-          "DeviceManagementConfiguration.Read.All",
-          "DeviceManagementConfiguration.ReadWrite.All",
           "User.Read",
           "Organization.Read.All",
           "Directory.Read.All",
           "Organization.ReadWrite.All",
-          "Directory.ReadWrite.All"
-        ],
-        "application": [
+          "Directory.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.Read.All",
-          "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementConfiguration.ReadWrite.All"
+        ],
+        "application": [
           "Organization.Read.All",
           "Directory.Read.All",
           "Organization.ReadWrite.All",
-          "Directory.ReadWrite.All"
+          "Directory.ReadWrite.All",
+          "DeviceManagementServiceConfig.Read.All",
+          "DeviceManagementServiceConfig.ReadWrite.All",
+          "DeviceManagementConfiguration.Read.All",
+          "DeviceManagementConfiguration.ReadWrite.All"
         ]
       },
       "queryParams": [
@@ -70952,6 +70952,51 @@
       ]
     },
     {
+      "path": "/reports/getClipchampActivityUserCounts(period='{period}')",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "Reports.Read.All"
+        ],
+        "application": [
+          "Reports.Read.All"
+        ]
+      },
+      "queryParams": [
+        "$format"
+      ]
+    },
+    {
+      "path": "/reports/getClipchampActivityUserCountsTrend(period='{period}')",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "Reports.Read.All"
+        ],
+        "application": [
+          "Reports.Read.All"
+        ]
+      },
+      "queryParams": [
+        "$format"
+      ]
+    },
+    {
+      "path": "/reports/getClipchampActivityUserDetail(period='{period}')",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "Reports.Read.All"
+        ],
+        "application": [
+          "Reports.Read.All"
+        ]
+      },
+      "queryParams": [
+        "$format"
+      ]
+    },
+    {
       "path": "/reports/getCredentialUsageSummary(period='{periodValue}')",
       "method": "GET",
       "permissions": {
@@ -75436,6 +75481,79 @@
       "path": "/security/auditLog/queries/{auditLogQueryId}/records",
       "method": "GET",
       "permissions": {}
+    },
+    {
+      "path": "/security/automation/rules",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "AutomationRules.Read.All"
+        ],
+        "application": [
+          "AutomationRules.Read.All"
+        ]
+      },
+      "queryParams": [
+        "$filter",
+        "$orderby",
+        "$count",
+        "$skip",
+        "$top",
+        "$select",
+        "$expand",
+        "$search"
+      ]
+    },
+    {
+      "path": "/security/automation/rules",
+      "method": "POST",
+      "permissions": {
+        "delegatedWork": [
+          "AutomationRules.ReadWrite.All"
+        ],
+        "application": [
+          "AutomationRules.ReadWrite.All"
+        ]
+      }
+    },
+    {
+      "path": "/security/automation/rules/{automationRuleId}",
+      "method": "DELETE",
+      "permissions": {
+        "delegatedWork": [
+          "AutomationRules.ReadWrite.All"
+        ],
+        "application": [
+          "AutomationRules.ReadWrite.All"
+        ]
+      }
+    },
+    {
+      "path": "/security/automation/rules/{automationRuleId}",
+      "method": "GET",
+      "permissions": {
+        "delegatedWork": [
+          "AutomationRules.Read.All"
+        ],
+        "application": [
+          "AutomationRules.Read.All"
+        ]
+      },
+      "queryParams": [
+        "$select"
+      ]
+    },
+    {
+      "path": "/security/automation/rules/{automationRuleId}",
+      "method": "PATCH",
+      "permissions": {
+        "delegatedWork": [
+          "AutomationRules.ReadWrite.All"
+        ],
+        "application": [
+          "AutomationRules.ReadWrite.All"
+        ]
+      }
     },
     {
       "path": "/security/caseManagement/caseTypeConfigurations",
@@ -91460,26 +91578,26 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "User.ReadBasic.All",
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementApps.Read.All",
+          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
+          "User.ReadBasic.All",
           "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
-          "DeviceManagementApps.Read.All",
-          "DeviceManagementApps.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
-          "User.Read.All",
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
+          "DeviceManagementApps.Read.All",
+          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementManagedDevices.Read.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
+          "User.Read.All",
           "DeviceManagementServiceConfig.Read.All",
-          "DeviceManagementServiceConfig.ReadWrite.All",
-          "DeviceManagementApps.Read.All",
-          "DeviceManagementApps.ReadWrite.All"
+          "DeviceManagementServiceConfig.ReadWrite.All"
         ]
       },
       "queryParams": [
@@ -91496,8 +91614,8 @@
         "ConsistencyLevel: eventual"
       ],
       "notes": [
-        "Guest users cannot call this API. For more information about the permissions for member and guest users, see What are the default user permissions in Microsoft Entra ID?.",
-        "The Microsoft Graph API for Intune requires an active Intune license for the tenant."
+        "The Microsoft Graph API for Intune requires an active Intune license for the tenant.",
+        "Guest users cannot call this API. For more information about the permissions for member and guest users, see What are the default user permissions in Microsoft Entra ID?."
       ]
     },
     {
@@ -91505,23 +91623,23 @@
       "method": "POST",
       "permissions": {
         "delegatedWork": [
+          "User.Create",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
-          "User.Create"
+          "DeviceManagementApps.ReadWrite.All"
         ],
         "application": [
+          "User.Create",
           "DeviceManagementConfiguration.ReadWrite.All",
           "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All",
           "DeviceManagementServiceConfig.ReadWrite.All",
-          "User.Create"
+          "DeviceManagementApps.ReadWrite.All"
         ]
       },
       "notes": [
-        "The Microsoft Graph API for Intune requires an active Intune license for the tenant.",
-        "To create external users as part of B2B collaboration with your organization, use the invitation API. To create a customer, citizen, or business partner in Microsoft Entra External ID in external tenants, see Example 4: Create a customer account."
+        "To create external users as part of B2B collaboration with your organization, use the invitation API. To create a customer, citizen, or business partner in Microsoft Entra External ID in external tenants, see Example 4: Create a customer account.",
+        "The Microsoft Graph API for Intune requires an active Intune license for the tenant."
       ]
     },
     {
@@ -91674,12 +91792,12 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "User.ReadWrite.All",
-          "UserAuthMethod-ResourceKey.ReadWrite.All"
+          "UserAuthMethod-ResourceKey.ReadWrite.All",
+          "User.ReadWrite.All"
         ],
         "application": [
-          "User.ReadWrite.All",
-          "UserAuthMethod-ResourceKey.ReadWrite.All"
+          "UserAuthMethod-ResourceKey.ReadWrite.All",
+          "User.ReadWrite.All"
         ]
       }
     },
@@ -91689,38 +91807,38 @@
       "permissions": {
         "delegatedWork": [
           "UserAuthMethod-ResourceKey.Read.All",
-          "User.Read",
+          "AppRoleAssignment.ReadWrite.All",
           "Calendars.ReadBasic",
           "UserAuthenticationMethod.Read",
-          "AppRoleAssignment.ReadWrite.All"
+          "User.Read"
         ],
         "delegatedPersonal": [
-          "User.Read",
-          "Calendars.ReadBasic"
+          "Calendars.ReadBasic",
+          "User.Read"
         ],
         "application": [
-          "Chat.Read.All",
           "UserAuthMethod-ResourceKey.Read.All",
-          "User.Read.All",
+          "Chat.Read.All",
+          "Directory.Read.All",
           "Calendars.ReadBasic",
           "UserAuthenticationMethod.Read",
-          "Directory.Read.All"
+          "User.Read.All"
         ]
       },
       "queryParams": [
-        "$top",
-        "$filter",
         "$select",
+        "$top",
         "$skip",
-        "$count",
+        "$filter",
         "$expand",
+        "$count",
         "$orderby",
         "$search"
       ],
       "notes": [
-        "These filter clauses can be joined by using the or operator. A filter clause can appear more than once in a query, and it can filter on a different value each time it appears within the query.",
         "Delta only returns messages within the last eight months. You can use GET /users/{id | user-principal-name}/chats/getAllMessages to retrieve older messages.",
-        "To ensure complete results for users with many indirect app role assignments, use the ConsistencyLevel header set to eventual and $count, as described in Advanced query capabilities on Azure AD directory objects. For an example, see Example 1."
+        "To ensure complete results for users with many indirect app role assignments, use the ConsistencyLevel header set to eventual and $count, as described in Advanced query capabilities on Azure AD directory objects. For an example, see Example 1.",
+        "These filter clauses can be joined by using the or operator. A filter clause can appear more than once in a query, and it can filter on a different value each time it appears within the query."
       ]
     },
     {
@@ -91728,13 +91846,13 @@
       "method": "PATCH",
       "permissions": {
         "delegatedWork": [
-          "UserAuthMethod-Phone.ReadWrite",
           "UserAuthenticationMethod.ReadWrite",
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthenticationMethod.ReadWrite.All",
+          "UserAuthMethod-Phone.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All",
-          "UserAuthenticationMethod.ReadWrite"
+          "UserAuthenticationMethod.ReadWrite",
+          "UserAuthenticationMethod.ReadWrite.All"
         ]
       }
     },
@@ -91743,24 +91861,24 @@
       "method": "POST",
       "permissions": {
         "delegatedWork": [
-          "Mail.Send",
           "UserAuthenticationMethod.ReadWrite.All",
           "UserAuthMethod-Email.ReadWrite",
           "Sites.ReadWrite.All",
-          "UserAuthMethod-Phone.ReadWrite",
-          "AppRoleAssignment.ReadWrite.All",
           "LicenseAssignment.ReadWrite.All",
+          "AppRoleAssignment.ReadWrite.All",
+          "Mail.Send",
+          "UserAuthMethod-Phone.ReadWrite",
           "UserAuthMethod-TAP.Read"
         ],
         "delegatedPersonal": [
           "Mail.Send"
         ],
         "application": [
-          "Mail.Send",
           "UserAuthenticationMethod.ReadWrite.All",
           "Sites.ReadWrite.All",
-          "AppRoleAssignment.ReadWrite.All",
           "LicenseAssignment.ReadWrite.All",
+          "AppRoleAssignment.ReadWrite.All",
+          "Mail.Send",
           "UserAuthMethod-TAP.Read.All"
         ]
       }
@@ -92052,8 +92170,8 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "TeamsAppInstallation.ReadWriteSelfForUser",
-          "TeamworkTargetedMessage.ReadWrite"
+          "TeamworkTargetedMessage.ReadWrite",
+          "TeamsAppInstallation.ReadWriteSelfForUser"
         ],
         "application": [
           "TeamsAppInstallation.ReadWriteSelfForUser.All"
@@ -92071,15 +92189,15 @@
           "TeamsAppInstallation.ReadForUser"
         ],
         "application": [
-          "TeamsAppInstallation.ReadForUser.All",
-          "TeamworkTargetedMessage.Read.All"
+          "TeamworkTargetedMessage.Read.All",
+          "TeamsAppInstallation.ReadForUser.All"
         ]
       },
       "queryParams": [
         "$filter",
+        "$top",
         "$select",
-        "$expand",
-        "$top"
+        "$expand"
       ],
       "notes": [
         "This API works differently in one or more national clouds. For details, see Implementation differences in national clouds."
@@ -92580,20 +92698,20 @@
         "delegatedWork": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementManagedDevices.Read.All",
+          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
           "DeviceManagementServiceConfig.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementConfiguration.Read.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.Read.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementApps.Read.All",
           "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementManagedDevices.Read.All",
+          "DeviceManagementManagedDevices.ReadWrite.All",
           "DeviceManagementServiceConfig.Read.All",
           "DeviceManagementServiceConfig.ReadWrite.All"
         ]
@@ -92609,14 +92727,14 @@
         "delegatedWork": [
           "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ],
         "application": [
           "DeviceManagementServiceConfig.ReadWrite.All",
           "DeviceManagementConfiguration.ReadWrite.All",
-          "DeviceManagementManagedDevices.ReadWrite.All",
-          "DeviceManagementApps.ReadWrite.All"
+          "DeviceManagementApps.ReadWrite.All",
+          "DeviceManagementManagedDevices.ReadWrite.All"
         ]
       },
       "notes": [
@@ -121618,7 +121736,7 @@
       "properties": [
         {
           "name": "action",
-          "type": "microsoft.graph.security.caseAction"
+          "type": "microsoft.graph.ediscovery.caseAction"
         },
         {
           "name": "completedDateTime",
@@ -121647,7 +121765,7 @@
         },
         {
           "name": "status",
-          "type": "microsoft.graph.security.caseOperationStatus"
+          "type": "microsoft.graph.ediscovery.caseOperationStatus"
         }
       ]
     },
@@ -121690,6 +121808,39 @@
         {
           "name": "status",
           "type": "microsoft.graph.security.caseManagement.caseSlaPolicyStatus"
+        }
+      ]
+    },
+    {
+      "name": "caseTask",
+      "properties": [
+        {
+          "name": "assignedTo",
+          "type": "String"
+        },
+        {
+          "name": "closingNotes",
+          "type": "String"
+        },
+        {
+          "name": "description",
+          "type": "String"
+        },
+        {
+          "name": "displayName",
+          "type": "String"
+        },
+        {
+          "name": "dueDateTime",
+          "type": "DateTimeOffset"
+        },
+        {
+          "name": "priority",
+          "type": "microsoft.graph.security.automation.caseTaskPriority"
+        },
+        {
+          "name": "status",
+          "type": "microsoft.graph.security.automation.caseTaskStatus"
         }
       ]
     },
@@ -123731,6 +123882,31 @@
         },
         {
           "name": "keyVaultUri",
+          "type": "String"
+        }
+      ]
+    },
+    {
+      "name": "clientInfo",
+      "properties": [
+        {
+          "name": "clientInfoType",
+          "type": "microsoft.graph.security.automation.clientInfoType"
+        },
+        {
+          "name": "email",
+          "type": "String"
+        },
+        {
+          "name": "name",
+          "type": "String"
+        },
+        {
+          "name": "objectId",
+          "type": "Guid"
+        },
+        {
+          "name": "userPrincipalName",
           "type": "String"
         }
       ]
@@ -132426,7 +132602,7 @@
       "name": "contentInfo",
       "properties": [
         {
-          "name": "contentFormat",
+          "name": "format",
           "type": "String"
         },
         {
@@ -132439,7 +132615,7 @@
         },
         {
           "name": "state",
-          "type": "contentState"
+          "type": "String"
         }
       ]
     },
@@ -133677,6 +133853,15 @@
       ]
     },
     {
+      "name": "createCaseTasksActionPayload",
+      "properties": [
+        {
+          "name": "tasks",
+          "type": "microsoft.graph.security.automation.caseTask collection"
+        }
+      ]
+    },
+    {
       "name": "createFromPageTemplate",
       "properties": [
         {
@@ -133743,16 +133928,16 @@
       "name": "credential",
       "properties": [
         {
-          "name": "fieldId",
+          "name": "displayName",
           "type": "String"
         },
         {
-          "name": "type",
-          "type": "String"
+          "name": "isValid",
+          "type": "Boolean"
         },
         {
-          "name": "value",
-          "type": "String"
+          "name": "lastValidDateTime",
+          "type": "DateTimeOffset"
         }
       ]
     },
@@ -135517,6 +135702,28 @@
       ]
     },
     {
+      "name": "customField",
+      "properties": [
+        {
+          "name": "fieldId",
+          "type": "Guid"
+        }
+      ]
+    },
+    {
+      "name": "customFieldDateTime",
+      "properties": [
+        {
+          "name": "fieldId",
+          "type": "Guid"
+        },
+        {
+          "name": "valueDateTime",
+          "type": "DateTimeOffset"
+        }
+      ]
+    },
+    {
       "name": "customFieldDateTimeValue",
       "properties": [
         {
@@ -135586,6 +135793,19 @@
       ]
     },
     {
+      "name": "customFieldNumber",
+      "properties": [
+        {
+          "name": "fieldId",
+          "type": "Guid"
+        },
+        {
+          "name": "value",
+          "type": "Int32"
+        }
+      ]
+    },
+    {
       "name": "customFieldNumberValue",
       "properties": [
         {
@@ -135595,11 +135815,37 @@
       ]
     },
     {
+      "name": "customFieldOptions",
+      "properties": [
+        {
+          "name": "fieldId",
+          "type": "Guid"
+        },
+        {
+          "name": "values",
+          "type": "String collection"
+        }
+      ]
+    },
+    {
       "name": "customFieldOptionsValue",
       "properties": [
         {
           "name": "values",
           "type": "String collection"
+        }
+      ]
+    },
+    {
+      "name": "customFieldString",
+      "properties": [
+        {
+          "name": "fieldId",
+          "type": "Guid"
+        },
+        {
+          "name": "value",
+          "type": "String"
         }
       ]
     },
@@ -138809,37 +139055,31 @@
       "name": "deployment",
       "properties": [
         {
-          "name": "content",
-          "type": "microsoft.graph.windowsUpdates.deployableContent",
-          "default": true
+          "name": "configuration",
+          "type": "microsoft.graph.networkaccess.deploymentConfiguration"
         },
         {
-          "name": "createdDateTime",
-          "type": "DateTimeOffset",
-          "default": true,
-          "notes": "Read-only"
+          "name": "deploymentEndDateTime",
+          "type": "DateTimeOffset"
         },
         {
-          "name": "id",
-          "type": "String",
-          "default": true,
-          "notes": "Read-only; Not nullable"
+          "name": "initiatedBy",
+          "type": "String"
         },
         {
           "name": "lastModifiedDateTime",
-          "type": "DateTimeOffset",
-          "default": true,
-          "notes": "Read-only"
+          "type": "DateTimeOffset"
         },
         {
-          "name": "settings",
-          "type": "microsoft.graph.windowsUpdates.deploymentSettings",
-          "default": true
+          "name": "requestId",
+          "type": "String"
         },
         {
-          "name": "state",
-          "type": "microsoft.graph.windowsUpdates.deploymentState",
-          "default": true
+          "name": "status",
+          "type": "microsoft.graph.networkaccess.deploymentStatus",
+          "filter": [
+            "eq"
+          ]
         }
       ]
     },
@@ -140579,12 +140819,12 @@
       "name": "deviceCompliancePolicy",
       "properties": [
         {
-          "name": "id",
-          "type": "String"
-        },
-        {
           "name": "roleScopeTagIds",
           "type": "String collection"
+        },
+        {
+          "name": "id",
+          "type": "String"
         },
         {
           "name": "createdDateTime",
@@ -146569,14 +146809,6 @@
       "name": "deviceManagementScript",
       "properties": [
         {
-          "name": "enforceSignatureCheck",
-          "type": "Boolean"
-        },
-        {
-          "name": "runAs32Bit",
-          "type": "Boolean"
-        },
-        {
           "name": "id",
           "type": "String"
         },
@@ -146607,12 +146839,20 @@
           "type": "runAsAccountType"
         },
         {
+          "name": "enforceSignatureCheck",
+          "type": "Boolean"
+        },
+        {
           "name": "fileName",
           "type": "String"
         },
         {
           "name": "roleScopeTagIds",
           "type": "String collection"
+        },
+        {
+          "name": "runAs32Bit",
+          "type": "Boolean"
         }
       ]
     },
@@ -162040,6 +162280,19 @@
       ]
     },
     {
+      "name": "groupCondition",
+      "properties": [
+        {
+          "name": "innerConditions",
+          "type": "microsoft.graph.security.automation.ruleCondition collection"
+        },
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.booleanConditionOperator"
+        }
+      ]
+    },
+    {
       "name": "groupDriftResourceInfo",
       "properties": [
         {
@@ -173614,7 +173867,7 @@
         },
         {
           "name": "contentType",
-          "type": "microsoft.graph.windowsUpdates.bodyType"
+          "type": "bodyType"
         }
       ]
     },
@@ -176279,12 +176532,12 @@
       "name": "loggedOnUser",
       "properties": [
         {
-          "name": "accountName",
+          "name": "userId",
           "type": "String"
         },
         {
-          "name": "domainName",
-          "type": "String"
+          "name": "lastLogOnDateTime",
+          "type": "DateTimeOffset"
         }
       ]
     },
@@ -187909,11 +188162,35 @@
           "type": "String"
         },
         {
+          "name": "Troubleshooting",
+          "type": ""
+        },
+        {
+          "name": "additionalInformation",
+          "type": "keyValuePair collection"
+        },
+        {
+          "name": "applicationId",
+          "type": "String"
+        },
+        {
+          "name": "correlationId",
+          "type": "String"
+        },
+        {
           "name": "eventDateTime",
           "type": "DateTimeOffset"
         },
         {
-          "name": "correlationId",
+          "name": "eventName",
+          "type": "String"
+        },
+        {
+          "name": "history",
+          "type": "mobileAppTroubleshootingHistoryItem collection"
+        },
+        {
+          "name": "managedDeviceIdentifier",
           "type": "String"
         },
         {
@@ -187921,32 +188198,8 @@
           "type": "deviceManagementTroubleshootingErrorDetails"
         },
         {
-          "name": "eventName",
-          "type": "String"
-        },
-        {
-          "name": "additionalInformation",
-          "type": "keyValuePair collection"
-        },
-        {
-          "name": "managedDeviceIdentifier",
-          "type": "String"
-        },
-        {
-          "name": "deviceId",
-          "type": "String"
-        },
-        {
           "name": "userId",
           "type": "String"
-        },
-        {
-          "name": "applicationId",
-          "type": "String"
-        },
-        {
-          "name": "history",
-          "type": "mobileAppTroubleshootingHistoryItem collection"
         }
       ]
     },
@@ -188264,15 +188517,15 @@
       "name": "modifiedProperty",
       "properties": [
         {
-          "name": "displayName",
-          "type": "String"
-        },
-        {
           "name": "newValue",
-          "type": "String"
+          "type": "microsoft.graph.security.caseManagement.valueProperty"
         },
         {
           "name": "oldValue",
+          "type": "microsoft.graph.security.caseManagement.valueProperty"
+        },
+        {
+          "name": "propertyName",
           "type": "String"
         }
       ]
@@ -194170,7 +194423,8 @@
         },
         {
           "name": "id",
-          "type": "String"
+          "type": "String",
+          "notes": "Read-only"
         },
         {
           "name": "lastActionDateTime",
@@ -194178,7 +194432,8 @@
         },
         {
           "name": "status",
-          "type": "microsoft.graph.longRunningOperationStatus"
+          "type": "String",
+          "notes": "Read-only"
         }
       ]
     },
@@ -204903,6 +205158,137 @@
       ]
     },
     {
+      "name": "propertyArrayChangedCondition",
+      "properties": [
+        {
+          "name": "changeType",
+          "type": "microsoft.graph.security.automation.propertyArrayChangedChangeType"
+        },
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        }
+      ]
+    },
+    {
+      "name": "propertyArrayCondition",
+      "properties": [
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        },
+        {
+          "name": "propertyValues",
+          "type": "String collection"
+        }
+      ]
+    },
+    {
+      "name": "propertyChangedCondition",
+      "properties": [
+        {
+          "name": "changeType",
+          "type": "microsoft.graph.security.automation.propertyChangedConditionChangeType"
+        },
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        },
+        {
+          "name": "propertyValues",
+          "type": "String collection"
+        }
+      ]
+    },
+    {
+      "name": "propertyCondition",
+      "properties": [
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        },
+        {
+          "name": "propertyValues",
+          "type": "String collection"
+        }
+      ]
+    },
+    {
+      "name": "propertyConditionBase",
+      "properties": [
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        }
+      ]
+    },
+    {
+      "name": "propertyDynamicChangedCondition",
+      "properties": [
+        {
+          "name": "changeType",
+          "type": "microsoft.graph.security.automation.propertyChangedConditionChangeType"
+        },
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        },
+        {
+          "name": "propertyPath",
+          "type": "String"
+        },
+        {
+          "name": "propertyValues",
+          "type": "String collection"
+        }
+      ]
+    },
+    {
+      "name": "propertyDynamicCondition",
+      "properties": [
+        {
+          "name": "operator",
+          "type": "microsoft.graph.security.automation.conditionOperator"
+        },
+        {
+          "name": "property",
+          "type": "microsoft.graph.security.automation.propertyConditionSupportedProperty"
+        },
+        {
+          "name": "propertyPath",
+          "type": "String"
+        },
+        {
+          "name": "propertyValues",
+          "type": "String collection"
+        }
+      ]
+    },
+    {
       "name": "propertyRule",
       "properties": [
         {
@@ -212232,6 +212618,149 @@
       ]
     },
     {
+      "name": "rule",
+      "properties": [
+        {
+          "name": "action",
+          "type": "microsoft.graph.security.automation.ruleAction"
+        },
+        {
+          "name": "conditions",
+          "type": "microsoft.graph.security.automation.ruleCondition",
+          "filter": [
+            "eq"
+          ]
+        },
+        {
+          "name": "createdBy",
+          "type": "microsoft.graph.security.automation.clientInfo",
+          "notes": "Read-only"
+        },
+        {
+          "name": "createdDateTime",
+          "type": "DateTimeOffset",
+          "filter": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge"
+          ],
+          "notes": "Read-only"
+        },
+        {
+          "name": "displayName",
+          "type": "String",
+          "filter": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge",
+            "contains",
+            "startswith",
+            "endswith"
+          ]
+        },
+        {
+          "name": "eTag",
+          "type": "String",
+          "filter": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge",
+            "contains",
+            "startswith",
+            "endswith"
+          ],
+          "notes": "Read-only"
+        },
+        {
+          "name": "id",
+          "type": "String",
+          "filter": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge",
+            "contains",
+            "startswith",
+            "endswith"
+          ]
+        },
+        {
+          "name": "lastModifiedBy",
+          "type": "microsoft.graph.security.automation.clientInfo",
+          "notes": "Read-only"
+        },
+        {
+          "name": "lastModifiedDateTime",
+          "type": "DateTimeOffset",
+          "filter": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge"
+          ],
+          "notes": "Read-only"
+        },
+        {
+          "name": "scopes",
+          "type": "String collection",
+          "filter": [
+            "any",
+            "all"
+          ]
+        },
+        {
+          "name": "tenantId",
+          "type": "String",
+          "filter": [
+            "eq",
+            "ne",
+            "lt",
+            "le",
+            "gt",
+            "ge",
+            "contains",
+            "startswith",
+            "endswith"
+          ],
+          "notes": "Read-only"
+        },
+        {
+          "name": "trigger",
+          "type": "microsoft.graph.security.automation.ruleTrigger"
+        }
+      ]
+    },
+    {
+      "name": "ruleAction",
+      "properties": [
+        {
+          "name": "actionProviderType",
+          "type": "microsoft.graph.security.automation.actionProviderType"
+        },
+        {
+          "name": "actionRequestPayload",
+          "type": "microsoft.graph.security.automation.actionRequestPayload"
+        },
+        {
+          "name": "actionType",
+          "type": "microsoft.graph.security.automation.actionType"
+        }
+      ]
+    },
+    {
       "name": "ruleBasedSubjectSet",
       "properties": [
         {
@@ -212301,6 +212830,27 @@
         {
           "name": "target",
           "type": "Int32"
+        }
+      ]
+    },
+    {
+      "name": "ruleTrigger",
+      "properties": [
+        {
+          "name": "expirationDateTime",
+          "type": "DateTimeOffset"
+        },
+        {
+          "name": "isEnabled",
+          "type": "Boolean"
+        },
+        {
+          "name": "triggersOn",
+          "type": "microsoft.graph.security.automation.resourceType"
+        },
+        {
+          "name": "triggersWhen",
+          "type": "microsoft.graph.security.automation.triggerEventType"
         }
       ]
     },
@@ -212441,6 +212991,15 @@
         {
           "name": "status",
           "type": "microsoft.graph.security.huntingRuleRunStatus"
+        }
+      ]
+    },
+    {
+      "name": "runPlaybookActionPayload",
+      "properties": [
+        {
+          "name": "playbookId",
+          "type": "String"
         }
       ]
     },
@@ -214650,6 +215209,15 @@
         {
           "name": "thumbprint",
           "type": "String"
+        }
+      ]
+    },
+    {
+      "name": "sendCaseEmailActionPayload",
+      "properties": [
+        {
+          "name": "recipients",
+          "type": "String collection"
         }
       ]
     },
@@ -231502,6 +232070,27 @@
       ]
     },
     {
+      "name": "updateAlertActionPayload",
+      "properties": [
+        {
+          "name": "assignedTo",
+          "type": "String"
+        },
+        {
+          "name": "classification",
+          "type": "microsoft.graph.security.automation.updateAlertClassification"
+        },
+        {
+          "name": "determination",
+          "type": "microsoft.graph.security.automation.updateAlertDetermination"
+        },
+        {
+          "name": "status",
+          "type": "microsoft.graph.security.automation.updateAlertStatus"
+        }
+      ]
+    },
+    {
       "name": "updateAllMessagesReadStateOperation",
       "properties": [
         {
@@ -231536,6 +232125,67 @@
         {
           "name": "previousCombinations",
           "type": "authenticationMethodModes collection"
+        }
+      ]
+    },
+    {
+      "name": "updateCaseActionPayload",
+      "properties": [
+        {
+          "name": "assignedTo",
+          "type": "String"
+        },
+        {
+          "name": "caseStatusId",
+          "type": "String"
+        },
+        {
+          "name": "classification",
+          "type": "microsoft.graph.security.automation.caseClassification"
+        },
+        {
+          "name": "closingNotes",
+          "type": "String"
+        },
+        {
+          "name": "customFields",
+          "type": "microsoft.graph.security.automation.customField collection"
+        },
+        {
+          "name": "description",
+          "type": "String"
+        },
+        {
+          "name": "determination",
+          "type": "microsoft.graph.security.automation.caseDetermination"
+        },
+        {
+          "name": "displayName",
+          "type": "String"
+        },
+        {
+          "name": "dueDateTime",
+          "type": "DateTimeOffset"
+        },
+        {
+          "name": "emailNotificationRecipients",
+          "type": "String collection"
+        },
+        {
+          "name": "priority",
+          "type": "microsoft.graph.security.automation.casePriority"
+        },
+        {
+          "name": "severity",
+          "type": "microsoft.graph.security.automation.caseSeverity"
+        },
+        {
+          "name": "summary",
+          "type": "String"
+        },
+        {
+          "name": "tags",
+          "type": "String collection"
         }
       ]
     },
@@ -240172,8 +240822,8 @@
       "name": "win32LobAppAutoUpdateSettings",
       "properties": [
         {
-          "name": "autoUpdateSupersededAppsState",
-          "type": "win32LobAutoUpdateSupersededAppsState"
+          "name": "autoUpdateSupersededApps",
+          "type": "win32LobAppAutoUpdateSupersededApps"
         }
       ]
     },
