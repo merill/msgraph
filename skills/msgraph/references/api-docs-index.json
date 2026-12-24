@@ -1,6 +1,6 @@
 {
   "version": "beta",
-  "generated": "2026-12-23T06:01:47Z",
+  "generated": "2026-12-24T06:01:48Z",
   "endpointCount": 6817,
   "resourceCount": 4875,
   "endpoints": [
@@ -1635,7 +1635,8 @@
         ]
       },
       "queryParams": [
-        "$filter"
+        "$filter",
+        "$expand"
       ]
     },
     {
@@ -1814,7 +1815,10 @@
         "application": [
           "ResourcePolicyDefinition.Read.All"
         ]
-      }
+      },
+      "queryParams": [
+        "$select"
+      ]
     },
     {
       "path": "/admin/resourcePolicy/definitions/{resourcePolicyDefinition-uniqueName}/previousVersions/{resourcePolicyDefinitionVersion-version}",
@@ -1838,7 +1842,10 @@
         "application": [
           "ResourcePolicyDefinition.Read.All"
         ]
-      }
+      },
+      "queryParams": [
+        "$select"
+      ]
     },
     {
       "path": "/admin/resourcePolicy/deletedItems/assignments",
@@ -50501,7 +50508,14 @@
     {
       "path": "/identityGovernance/entitlementManagement/controlConfigurations/entraIdProtectionRiskyUserApproval",
       "method": "GET",
-      "permissions": {},
+      "permissions": {
+        "delegatedWork": [
+          "EntitlementManagement.Read.All"
+        ],
+        "application": [
+          "EntitlementManagement.Read.All"
+        ]
+      },
       "queryParams": [
         "$select"
       ]
@@ -50509,12 +50523,26 @@
     {
       "path": "/identityGovernance/entitlementManagement/controlConfigurations/entraIdProtectionRiskyUserApproval",
       "method": "PUT",
-      "permissions": {}
+      "permissions": {
+        "delegatedWork": [
+          "EntitlementManagement.ReadWrite.All"
+        ],
+        "application": [
+          "EntitlementManagement.ReadWrite.All"
+        ]
+      }
     },
     {
       "path": "/identityGovernance/entitlementManagement/controlConfigurations/insiderRiskyUserApproval",
       "method": "GET",
-      "permissions": {},
+      "permissions": {
+        "delegatedWork": [
+          "EntitlementManagement.Read.All"
+        ],
+        "application": [
+          "EntitlementManagement.Read.All"
+        ]
+      },
       "queryParams": [
         "$select"
       ]
@@ -50522,7 +50550,14 @@
     {
       "path": "/identityGovernance/entitlementManagement/controlConfigurations/insiderRiskyUserApproval",
       "method": "PUT",
-      "permissions": {}
+      "permissions": {
+        "delegatedWork": [
+          "EntitlementManagement.ReadWrite.All"
+        ],
+        "application": [
+          "EntitlementManagement.ReadWrite.All"
+        ]
+      }
     },
     {
       "path": "/identityGovernance/entitlementManagement/externalOriginResourceConnectors",
@@ -53975,10 +54010,10 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-Email.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-Email.ReadWrite.All"
         ]
       }
     },
@@ -54144,10 +54179,10 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthenticationMethod.ReadWrite"
+          "UserAuthMethod-MicrosoftAuthApp.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-MicrosoftAuthApp.ReadWrite.All"
         ]
       }
     },
@@ -54270,7 +54305,7 @@
           "UserAuthMethod-Phone.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-Phone.ReadWrite.All"
         ]
       },
       "notes": [
@@ -54306,10 +54341,10 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthenticationMethod.ReadWrite"
+          "UserAuthMethod-PlatformCred.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-PlatformCred.ReadWrite.All"
         ]
       }
     },
@@ -54438,10 +54473,10 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthenticationMethod.ReadWrite"
+          "UserAuthMethod-SoftwareOATH.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-SoftwareOATH.ReadWrite.All"
         ]
       }
     },
@@ -54474,10 +54509,10 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthenticationMethod.ReadWrite"
+          "UserAuthMethod-TAP.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-TAP.ReadWrite.All"
         ]
       }
     },
@@ -54510,10 +54545,10 @@
       "method": "DELETE",
       "permissions": {
         "delegatedWork": [
-          "UserAuthenticationMethod.ReadWrite"
+          "UserAuthMethod-WindowsHello.ReadWrite"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-WindowsHello.ReadWrite.All"
         ]
       }
     },
@@ -88389,6 +88424,9 @@
       "path": "/teams/{team-id}/channels/{channel-id}/tags/{teamworkChannelTag-id}/members",
       "method": "POST",
       "permissions": {
+        "delegatedWork": [
+          "TeamworkTag.ReadWrite"
+        ],
         "application": [
           "TeamworkTag.ReadWrite.All"
         ]
@@ -88528,7 +88566,7 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "TeamMember.Read.All"
+          "TeamMember.ReadWriteNonOwnerRole.All"
         ]
       },
       "queryParams": [
@@ -88558,7 +88596,7 @@
       "method": "GET",
       "permissions": {
         "delegatedWork": [
-          "TeamMember.Read.All"
+          "TeamMember.ReadWriteNonOwnerRole.All"
         ]
       },
       "queryParams": [
@@ -91847,12 +91885,13 @@
       "permissions": {
         "delegatedWork": [
           "UserAuthenticationMethod.ReadWrite",
-          "UserAuthenticationMethod.ReadWrite.All",
+          "UserAuthMethod-Email.ReadWrite",
           "UserAuthMethod-Phone.ReadWrite"
         ],
         "application": [
           "UserAuthenticationMethod.ReadWrite",
-          "UserAuthenticationMethod.ReadWrite.All"
+          "UserAuthMethod-Email.ReadWrite.All",
+          "UserAuthMethod-Phone.ReadWrite.All"
         ]
       }
     },
@@ -91874,11 +91913,12 @@
           "Mail.Send"
         ],
         "application": [
-          "UserAuthenticationMethod.ReadWrite.All",
+          "UserAuthMethod-Email.ReadWrite.All",
           "Sites.ReadWrite.All",
           "LicenseAssignment.ReadWrite.All",
           "AppRoleAssignment.ReadWrite.All",
           "Mail.Send",
+          "UserAuthMethod-Phone.ReadWrite.All",
           "UserAuthMethod-TAP.Read.All"
         ]
       }
@@ -195621,6 +195661,10 @@
       "properties": [
         {
           "name": "deviceGroups",
+          "type": "String collection"
+        },
+        {
+          "name": "logAnalyticsWorkspaceIds",
           "type": "String collection"
         },
         {
